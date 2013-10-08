@@ -1,14 +1,14 @@
 ### Example: Bitstamp
 
-# FAQ
+## FAQ
 
-Debug
+## Debug
 Powinna być możliwość uruchomienia trybu developerskiego, który umożliwiałby otwarcie inspectora z consolą js a także przeładowanie całej hiveappki bo samo “reload” nie działa jak trzeba.
 
-Security
+## Security
 Czy appki są sandboxowane tak jak extensions w chromie? N
 
-Specification
+## Specification
 
 1. Sending bitcoins
 
