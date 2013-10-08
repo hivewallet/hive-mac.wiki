@@ -1,5 +1,4 @@
-Example: Bitstamp
-
+### Example: Bitstamp
 
 FAQ
 
