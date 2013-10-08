@@ -96,3 +96,9 @@
 
     [notificationCenter postNotificationName:HISendWindowDidClose object:self];
     ```
+
+- wrap all strings in code that will be displayed in the UI in `NSLocalizedString`:
+
+    ```objc
+    [field.cell setPlaceholderString:NSLocalizedString(@"First name", @"First name field placeholder")];
+    ```
