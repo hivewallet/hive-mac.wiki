@@ -1,1 +1,1 @@
-Welcome to the hive-osx wiki!
+[Hive API]
