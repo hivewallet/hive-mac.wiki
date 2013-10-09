@@ -1,6 +1,6 @@
-Hive apps are based on HTML5. You can use most of its features. The Hive window in terms of size is usually similar to phone screen so we recommend to follow mobile sites design guidelines. 
+Hive apps are made with HTML, CSS and JavaScript. You can use most features as in a standard web application. The Hive window is proportioned more similarly to a mobile phone, so we recommend to follow mobile web design guidelines. 
 
-Each Hive app has access to bitcoin object with wallet functions like sendCoinsForAddress() or getClientInfo(). You can find a mockup of this API here: https://github.com/grabhive/hiveapp-support_hive/blob/master/js/fake_hive.js
+Each Hive app has access to a Bitcoin object with wallet functions such as sendCoinsForAddress() or getClientInfo(). You can find a mockup of this API here: https://github.com/grabhive/hiveapp-support_hive/blob/master/js/fake_hive.js
 
 For each app please:
 * follow API guidelines
