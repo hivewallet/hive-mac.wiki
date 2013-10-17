@@ -1,120 +1,136 @@
-### Example: Bitstamp
+# !!! RELEASE CANDIDATE VERSION, THIS IS NOT FINAL YET
 
-## FAQ
+## API Specification
 
-## Debug
-Powinna być możliwość uruchomienia trybu developerskiego, który umożliwiałby otwarcie inspectora z consolą js a także przeładowanie całej hiveappki bo samo “reload” nie działa jak trzeba.
+### General rules
 
-## Security
-Czy appki są sandboxowane tak jak extensions w chromie? N
+* all API calls are currently made through a single top level object named `bitcoin`
+* all methods have a `callback` argument at the end, and will asynchronously return data through this callback (function return value will always be `undefined`)
+* Bitcoin amounts are always passed through the API as integer values with amounts in satoshi, i.e. 0.5 BTC should be passed as 50000000
 
-## Specification
+### Getting information about the user
 
-1. Sending bitcoins
+```js
+bitcoin.getUserInfo(callback)
+```
 
-bitcoin.sendCoins(hash, amount, callback);
-bitcoin.sendCoinsForAddress(hash, amount, callback);
+Arguments:
 
-hash - string value of hash address where coins should be sent
-amount - float value in BTC how much should there be sent
-
-callback - function that takes two parameters - success flag and hash id of commited transaction if successful
-
-requestCoinsAndAddress:
-
-callback - function that takes three parameters - success flag and hash id of commited transaction if successful and address dictionary (if successful)
-
-Example:
-
-bitcoin.sendCoins('mhGajXr3Yve6aRkAyL9twVWXfw8qoakyZS', 
-			   10.0, 
-			   function(success, hash) 
-		           { 
-				alert('Finished with success ' + success + ' and hash ' + hash); 
-                           });
-
-2. Requesting an unknown amount of bitcoins (user to specify)
-
-bitcoin.requestCoins(hash, callback)
-bitcoin.requestCoinsAndAddress(hash, callback);
-
-hash - string value of hash address where coins should be sent
-
-requestCoins:
-
-callback - function that takes two parameters - success flag and hash id of commited transaction if successful 
-
-requestCoinsAndAddress:
-
-callback - function that takes three parameters - success flag and hash id of commited transaction if successful and address dictionary (if successful)
-
+* callback:function (*required*) - will be called with arguments:
+  - info:hash - information about the user:
+    - firstName:string
+    - lastName:string
+    - email:string
+    - address:string - user's main (and currently the only) Bitcoin address
 
 Example:
 
-bitcoin.requestCoins('mhGajXr3Yve6aRkAyL9twVWXfw8qoakyZS', 
-			   function(success, hash) 
-		           { 
-				alert('Finished with success ' + success + ' and hash ' + hash); 
-                           });
+```js
+bitcoin.getUserInfo(function(info) { 
+  alert('Hello, ' + info.firstName + ' ' + info.lastName + '!');
+}
 
-3. Requesting transaction details (all data about given transaction info)
+### Getting information about system settings
 
-bitcoin.getTransaction(hash, callback)
+```js
+bitcoin.getSystemInfo(callback)
+```
 
-hash - txid of the transaction we want info about
-callback - function that takes one parameter - transaction object (dictionary)
+Arguments:
 
-Transaction dictionary contains following keys:
-	amount - float value of amount of the transaction (negative value if sent by the client, positive otherwise)	
-	txid - hash id of the transaction
-	confirmations - number of confirmations for given transaction (so far)
-	address - hash address where money has been sent to or received from
-	category - category of the transaction: send, receive or generate
-	time - time of the transaction
+* callback:function (*required*) - will be called with arguments:
+  - info:hash - information about the system:
+    - decimalSeparator:string - a comma or a dot, depending on user's system locale
+
+In future this will probably include information about user's language and region settings etc.
 
 Example:
 
-bitcoin.requestCoins('mhGajXr3Yve6aRkAyL9twVWXfw8qoakyZS', 
-			   function(success, hash) 
-		           { 
-				bitcoin.getTransaction(hash, function(trans) {
-					alert('Transaction is for amount: ' + trans['amount']);
-				});
-                           });
+```js
+bitcoin.getSystemInfo(function(info) {
+  $('#amount').val('0' + info.decimalSeparator + '005');
+}
+```
 
-4. Requesting client information
+### Getting information about previous transactions
 
-bitcoin.getClientInfo(callback)
+```js
+bitcoin.getTransaction(transactionId, callback)
+```
 
-callback - Function that takes one parameter - object of the client info dictionary
+Arguments:
 
-Dicitonary contains following keys:
-	firstname - obvious
-	lastname - obvious again
-	email - …right
-	address - wallet address
-	street - street name
-	zipcode - …
-	city - …
-	county - …
-	country - …
+* transactionId:string (*required*) - ID of the transaction
+* callback:function (*required*) - will be called with arguments:
+  - info:hash - information about the transaction (if one is found):
+    - id:string - transaction ID
+    - amount:number - in satoshi
+    - type:string - either "incoming" or "outgoing" (you can use `bitcoin.TX_TYPE_INCOMING` and `bitcoin.TX_TYPE_OUTGOING` constants)
+    - timestamp:string - time of creating the transaction - a date string in ISO format, call `new Date(timestamp)` to get a `Date` object
+    - inputAddresses:array[string]
+    - outputAddresses:array[string]
 
-Example:
+If transaction can't be found, the callback will return `null`. If transaction ID is not even a valid ID, it should also return `null` (currently it crashes Hive, see <https://github.com/grabhive/BitcoinKit/issues/8>).
 
-bitcoin.getClientInfo(function(info) { 
-				alert('Finished with ' + info['firstname'] + ' ' + info['lastname']); 
-			     });
-
-5. Registering BTC/mBTC curency change within the app
-
-bitcoin.setCurrencyChangeCallback(callback);
-
-callback - takes one parameter - boolean value. If true - currenty is BTC. false - mBTC.
-
-callback is automatically triggered once upon registration with current status. Whenever Hive will change the currency, callback will be triggered once again.
+At the moment one of the `inputAddresses`/`outputAddresses` arrays will contain one address (the address to which you've sent or from which you've received Bitcoin) and the other will be empty. This will be changed in the future.
 
 Example:
 
-bitcoin.setCurrencyChangeCallback(function(btc) { 
-				alert('Hive uses BTC’ + btc); 
-			     });
+```js
+bitcoin.getTransaction(lastTransactionId, function(tx) {
+  if (tx) {
+    if (tx.type == bitcoin.TX_TYPE_INCOMING) {
+      alert("You've received " + (tx.amount / bitcoin.BTC_IN_SATOSHI) + " BTC from " + tx.inputAddresses[0]);
+    } else {
+      alert("You've sent " + (tx.amount / bitcoin.BTC_IN_SATOSHI) + " BTC to " + tx.outputAddresses[0]);
+    }
+  } else {
+    alert("Hmm, something went wrong...");
+  }
+});
+```
+
+### Opening the "Send Bitcoin" window
+
+```js
+bitcoin.sendMoney(address, amount, callback)
+```
+
+Arguments:
+
+* address:string (*required*) - target Bitcoin address
+* amount:number (*optional*) - requested amount, in satoshi; if not given, user will be able to choose any amount
+* callback:function (*optional*) - will be called with arguments:
+  - success:boolean - true if a transaction has been made, false if the user has closed the dialog without making one
+  - transactionId:string - if a transaction has been made, this will contain the ID of the transaction that can be used to call `getTransaction`
+
+You can use these constants to help with Bitcoin to satoshi conversions:
+
+* bitcoin.BTC_IN_SATOSHI = 100000000
+* bitcoin.MBTC_IN_SATOSHI = 100000
+* bitcoin.UBTC_IN_SATOSHI = 100
+
+Example:
+
+```js
+bitcoin.sendMoney(
+  '142m1MpXHhymF4aASiWwYohe1Y55v5BQwc',
+  10 * bitcoin.MBTC_IN_SATOSHI,
+  function(success, transactionId) {
+    if (success) {
+      bitcoin.getTransaction(transactionId, function(t) {
+        var btc = t.amount / bitcoin.BTC_IN_SATOSHI;
+        alert('Thanks for sending us ' + btc + ' BTC!');
+      });
+    }
+  }
+);
+```
+
+## Testing the API
+
+Current builds have a `WebKitDeveloperExtras` option set to true in the preferences (this is set in `HIAppDelegate`). This means that you can right click inside any app, choose "Inspect" and you get access to the standard WebKit developer console, where you can play with the API, check error messages etc. If the default setting is changed in the future, you can always override it with:
+
+```
+defaults write com.grabhive.Hive WebKitDeveloperExtras TRUE
+```
