@@ -18,10 +18,10 @@ Arguments:
 
 * callback:function (*required*) - will be called with arguments:
   - info:hash - information about the user:
-    - firstName:string
-    - lastName:string
-    - email:string
-    - address:string - user's main (and currently the only) Bitcoin address
+      - firstName:string
+      - lastName:string
+      - email:string
+      - address:string - user's main (and currently the only) Bitcoin address
 
 Example:
 
@@ -40,7 +40,7 @@ Arguments:
 
 * callback:function (*required*) - will be called with arguments:
   - info:hash - information about the system:
-    - decimalSeparator:string - a comma or a dot, depending on user's system locale
+      - decimalSeparator:string - a comma or a dot, depending on user's system locale
 
 In future this will probably include information about user's language and region settings etc.
 
@@ -63,12 +63,12 @@ Arguments:
 * transactionId:string (*required*) - ID of the transaction
 * callback:function (*required*) - will be called with arguments:
   - info:hash - information about the transaction (if one is found):
-    - id:string - transaction ID
-    - amount:number - in satoshi
-    - type:string - either "incoming" or "outgoing" (you can use `bitcoin.TX_TYPE_INCOMING` and `bitcoin.TX_TYPE_OUTGOING` constants)
-    - timestamp:string - time of creating the transaction - a date string in ISO format, call `new Date(timestamp)` to get a `Date` object
-    - inputAddresses:array[string]
-    - outputAddresses:array[string]
+      - id:string - transaction ID
+      - amount:number - in satoshi
+      - type:string - either "incoming" or "outgoing" (you can use `bitcoin.TX_TYPE_INCOMING` and `bitcoin.TX_TYPE_OUTGOING` constants)
+      - timestamp:string - time of creating the transaction - a date string in ISO format, call `new Date(timestamp)` to get a `Date` object
+      - inputAddresses:array[string]
+      - outputAddresses:array[string]
 
 If transaction can't be found, the callback will return `null`. If transaction ID is not even a valid ID, it should also return `null` (currently it crashes Hive, see <https://github.com/grabhive/BitcoinKit/issues/8>).
 
