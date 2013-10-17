@@ -29,6 +29,7 @@ Example:
 bitcoin.getUserInfo(function(info) { 
   alert('Hello, ' + info.firstName + ' ' + info.lastName + '!');
 }
+```
 
 ### Getting information about system settings
 
