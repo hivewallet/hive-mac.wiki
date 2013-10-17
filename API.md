@@ -114,10 +114,7 @@ You can use these constants to help with Bitcoin to satoshi conversions:
 Example:
 
 ```js
-bitcoin.sendMoney(
-  '142m1MpXHhymF4aASiWwYohe1Y55v5BQwc',
-  10 * bitcoin.MBTC_IN_SATOSHI,
-  function(success, transactionId) {
+bitcoin.sendMoney('142m1MpXHhymF4aASiWwYohe1Y55v5BQwc', 10 * bitcoin.MBTC_IN_SATOSHI, function(success, transactionId) {
     if (success) {
       bitcoin.getTransaction(transactionId, function(t) {
         var btc = t.amount / bitcoin.BTC_IN_SATOSHI;
