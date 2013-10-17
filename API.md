@@ -16,12 +16,12 @@ bitcoin.getUserInfo(callback)
 
 Arguments:
 
-* callback:function (*required*) - will be called with arguments:
-  - info:hash - information about the user:
-      - firstName:string
-      - lastName:string
-      - email:string
-      - address:string - user's main (and currently the only) Bitcoin address
+* callback: function (*required*) - will be called with arguments:
+  - info: hash - information about the user:
+      - firstName: string
+      - lastName: string
+      - email: string
+      - address: string - user's main (and currently the only) Bitcoin address
 
 Example:
 
@@ -39,9 +39,9 @@ bitcoin.getSystemInfo(callback)
 
 Arguments:
 
-* callback:function (*required*) - will be called with arguments:
-  - info:hash - information about the system:
-      - decimalSeparator:string - a comma or a dot, depending on user's system locale
+* callback: function (*required*) - will be called with arguments:
+  - info: hash - information about the system:
+      - decimalSeparator: string - a comma or a dot, depending on user's system locale
 
 In future this will probably include information about user's language and region settings etc.
 
@@ -61,15 +61,15 @@ bitcoin.getTransaction(transactionId, callback)
 
 Arguments:
 
-* transactionId:string (*required*) - ID of the transaction
-* callback:function (*required*) - will be called with arguments:
-  - info:hash - information about the transaction (if one is found):
-      - id:string - transaction ID
-      - amount:number - in satoshi
-      - type:string - either "incoming" or "outgoing" (you can use `bitcoin.TX_TYPE_INCOMING` and `bitcoin.TX_TYPE_OUTGOING` constants)
-      - timestamp:string - time of creating the transaction - a date string in ISO format, call `new Date(timestamp)` to get a `Date` object
-      - inputAddresses:array[string]
-      - outputAddresses:array[string]
+* transactionId: string (*required*) - ID of the transaction
+* callback: function (*required*) - will be called with arguments:
+  - info: hash - information about the transaction (if one is found):
+      - id: string - transaction ID
+      - amount: number - in satoshi
+      - type: string - either "incoming" or "outgoing" (you can use `bitcoin.TX_TYPE_INCOMING` and `bitcoin.TX_TYPE_OUTGOING` constants)
+      - timestamp: string - time of creating the transaction - a date string in ISO format, call `new Date(timestamp)` to get a `Date` object
+      - inputAddresses: array[string]
+      - outputAddresses: array[string]
 
 If transaction can't be found, the callback will return `null`. If transaction ID is not even a valid ID, it should also return `null` (currently it crashes Hive, see <https://github.com/grabhive/BitcoinKit/issues/8>).
 
@@ -99,11 +99,11 @@ bitcoin.sendMoney(address, amount, callback)
 
 Arguments:
 
-* address:string (*required*) - target Bitcoin address
-* amount:number (*optional*) - requested amount, in satoshi; if not given, user will be able to choose any amount
-* callback:function (*optional*) - will be called with arguments:
-  - success:boolean - true if a transaction has been made, false if the user has closed the dialog without making one
-  - transactionId:string - if a transaction has been made, this will contain the ID of the transaction that can be used to call `getTransaction`
+* address: string (*required*) - target Bitcoin address
+* amount: number (*optional*) - requested amount, in satoshi; if not given, user will be able to choose any amount
+* callback: function (*optional*) - will be called with arguments:
+  - success: boolean - true if a transaction has been made, false if the user has closed the dialog without making one
+  - transactionId: string - if a transaction has been made, this will contain the ID of the transaction that can be used to call `getTransaction`
 
 You can use these constants to help with Bitcoin to satoshi conversions:
 
