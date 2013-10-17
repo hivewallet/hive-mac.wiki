@@ -16,7 +16,7 @@ bitcoin.getUserInfo(callback)
 
 Arguments:
 
-* callback: function (*required*) - will be called with arguments:
+* callback: function *(required)* - will be called with arguments:
   - info: hash - information about the user:
       - firstName: string
       - lastName: string
@@ -39,7 +39,7 @@ bitcoin.getSystemInfo(callback)
 
 Arguments:
 
-* callback: function (*required*) - will be called with arguments:
+* callback: function *(required)* - will be called with arguments:
   - info: hash - information about the system:
       - decimalSeparator: string - a comma or a dot, depending on user's system locale
 
@@ -61,8 +61,8 @@ bitcoin.getTransaction(transactionId, callback)
 
 Arguments:
 
-* transactionId: string (*required*) - ID of the transaction
-* callback: function (*required*) - will be called with arguments:
+* transactionId: string *(required)* - ID of the transaction
+* callback: function *(required)* - will be called with arguments:
   - info: hash - information about the transaction (if one is found):
       - id: string - transaction ID
       - amount: number - in satoshi
@@ -99,9 +99,9 @@ bitcoin.sendMoney(address, amount, callback)
 
 Arguments:
 
-* address: string (*required*) - target Bitcoin address
-* amount: number (*optional*) - requested amount, in satoshi; if not given, user will be able to choose any amount
-* callback: function (*optional*) - will be called with arguments:
+* address: string *(required)* - target Bitcoin address
+* amount: number *(optional)* - requested amount, in satoshi; if not given, user will be able to choose any amount
+* callback: function *(optional)* - will be called with arguments:
   - success: boolean - true if a transaction has been made, false if the user has closed the dialog without making one
   - transactionId: string - if a transaction has been made, this will contain the ID of the transaction that can be used to call `getTransaction`
 
