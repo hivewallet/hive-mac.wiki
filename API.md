@@ -1,5 +1,3 @@
-# !!! RELEASE CANDIDATE VERSION, THIS IS NOT FINAL YET
-
 ## API Specification
 
 ### General rules
