@@ -45,6 +45,8 @@ The .strings files to be translated are in `Hive/xx.lproj` and `Hive/Controllers
 
 When translating the view controller strings files (in `Controllers`), you don't need to translate every single entry - there are some labels listed there that just don't appear in the UI at all. I don't have any good ideas how to hide those. If you see an entry named like a type of a control like "Label", "Text Cell" etc., or one that looks like a placeholder string (e.g. "John Whatshisface") then just skip it because it won't be used anyway. (`Localizable.strings` doesn't have this problem - all the entries there are needed.)
 
+Do not translate the .xib files - we will generate them automatically from the .strings files ([as explained above](https://github.com/grabhive/hive-osx/wiki/I18n-guide#updating-the-translated-xib-files)).
+
 ### Testing
 
 If you want to test the translations after you make a change, you'll need to have all the developer tools installed. Install latest Xcode (5.0+) and then follow the [README](https://github.com/grabhive/hive-osx) to install everything that Hive requires (if you can't make it work and you think something is missing in the installation instructions, please tell us!).
