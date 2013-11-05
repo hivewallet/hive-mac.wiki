@@ -5,7 +5,6 @@ How to make a new Hive release:
 ## 1. Prepare the .app bundle
 
 * make sure you have the right revision checked out in git
-* make sure `TESTING_NETWORK` is commented out in Hive-Prefix.pch (it's not by default)
 * create the build with Product > Archive
 * in the Organizer window that should open at the end, select the first release at the top, and choose "Show in Finder" in the context menu
 * show the context menu on the selected bundle and choose "Show Package Contents"
