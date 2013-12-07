@@ -122,6 +122,49 @@ bitcoin.sendMoney('142m1MpXHhymF4aASiWwYohe1Y55v5BQwc', 10 * bitcoin.MBTC_IN_SAT
 });
 ```
 
+### Sending proxied requests to web APIs
+
+```js
+bitcoin.makeRequest(url, options)
+```
+
+This can be used to connect to web APIs that don't support access from in-browser Javascript using methods like JSON or CORS. When you call this method, Hive will make an HTTP request to the given URL in native code on behalf of the app and will return the results to the callback functions set in the `options` hash. This lets you bypass same-origin policy restrictions, because the request doesn't have access to any user cookies.
+
+For security reasons, you need to declare all hostnames to which you want to connect this way in the [application manifest](https://github.com/hivewallet/hive-osx/wiki/How-to-build-a-Hive-app#manifest-file).
+
+Arguments:
+
+* url: string *(required)* - URL to which the request is sent
+* options: dictionary *(optional)*
+
+Possible options:
+
+* type: string - the HTTP method to be used (default: `"GET"`)
+* dataType: string - expected response type; if set to `"json"`, Hive will always try to parse the response as JSON, regardless of the returned content type (by default it will only attempt that if a JSON content type is returned)
+* data: string/dictionary - data or parameters to be sent with the request:
+  - for GET, HEAD and DELETE requests, this will be appended to the URL
+  - for POST and PUT requests, this will be sent as POST data
+  - if the argument is a dictionary, then its values should only be numbers or strings, and it will be converted to a proper params string
+* headers: dictionary - list of key-value pairs of HTTP headers to be set (values should only be numbers or strings)
+* success: function - callback to be called on successful response; will be called with arguments:
+  - response: string/object - response text or parsed JSON object
+  - status: number - HTTP status code
+* error: function - callback to be called when request fails; will be called with arguments:
+  - response: string - response text
+  - status: number - HTTP status code
+  - error: object - error details
+* complete: function - callback to be called regardless if request succeeds or not, after the `success` or `error` callback, with the same arguments as one of those
+
+Example:
+
+```js
+bitcoin.makeRequest('https://www.bitstamp.net/api/ticker', {
+  success: function(data) {
+    console.log('1 BTC = ' + data.last + ' USD');
+  }
+});
+```
+
 ## Testing the API
 
 Current builds have a `WebKitDeveloperExtras` option set to true in the preferences (this is set in `HIAppDelegate`). This means that you can right click inside any app, choose "Inspect" and you get access to the standard WebKit developer console, where you can play with the API, check error messages etc. If the default setting is changed in the future, you can always override it with:
