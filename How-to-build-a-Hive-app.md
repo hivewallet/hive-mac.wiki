@@ -44,10 +44,11 @@ List of fields that can be included in the JSON:
 * **tor: string** *(optional)* - currently unused, but we plan to use this value in the future to determine if this app should use Tor connections; set this to `"allow"`, `"require"` or `"disable"` (default is `"allow"`)
 
 
-### Index file
+### Index page
 
 The `index.html` file is the entry point to your app. It should render the app's main view, load necessary scripts and stylesheets, and so on. Remember that the Hive window has proportions and dimensions similar to a mobile phone screen, so you should design this page like a mobile website. Don't assume any specific dimensions - be prepared for page width between approximately 275px and 500px and height from 400px to 800px or more.
 
+The page is loaded at an HTTP URL - Hive uses internal virtual URLs, which are used to load files that are actually stored inside the app's bundle. Currently the addresses are of the form `http://your_app_name.hiveapp/`, but you should not rely on this as this might change in the future. If possible, you should rather extract the base hostname and URL from `window.location`.
 
 ### JavaScript API
 
