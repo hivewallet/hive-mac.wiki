@@ -54,6 +54,18 @@ The `index.html` file is the entry point to your app. It should render the app's
 To access user's data and prompt the user to send Bitcoin to a given address, we should use our JavaScript API - check out [our API specification](https://github.com/grabhive/hive-osx/wiki/API).
 
 
+### Data storage
+
+You might want to store various user data, configuration, application state etc. in a persistent storage in order to preserver user's context when they navigate away from the app. You can use standard browser cookies for that purpose - just remember to set a persistent cookie if necessary, i.e. with an expiration date, like this:
+
+```js
+document.cookie = 'selectedTab=1; expires=' + date.toGMTString();
+```
+
+If you don't set an expiration date, a session cookie will be set, so it will disappear after Hive is restarted.
+
+Another method of persisting data could be `localStorage`; unfortunately, at the moment it isn't persisted between sessions and is lost after a restart, so you should not rely on it.
+
 ### Bundling the app
 
 To load the app into Hive, user needs to download your app files bundled inside a zip archive with the extension changed to `.hiveapp`, and then double-click the bundle in Finder and confirm the action in Hive. When you're ready to release a new version of the app, pack the application inside an archive, rename it and upload it somewhere, e.g. to the "Releases" page in your GitHub repository. We're planning to have a central repository linking all apps to a single place ([watch this ticket](https://github.com/grabhive/hive-osx/issues/56)), but for now users will have to download and install it manually.
