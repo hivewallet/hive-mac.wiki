@@ -70,3 +70,19 @@ Another method of persisting data could be `localStorage`; unfortunately, at the
 ### Bundling the app
 
 To load the app into Hive, user needs to download your app files bundled inside a zip archive with the extension changed to `.hiveapp`, and then double-click the bundle in Finder and confirm the action in Hive. When you're ready to release a new version of the app, pack the application inside an archive, rename it and upload it somewhere, e.g. to the "Releases" page in your GitHub repository. We're planning to have a central repository linking all apps to a single place ([watch this ticket](https://github.com/grabhive/hive-osx/issues/56)), but for now users will have to download and install it manually.
+
+### Development tips
+
+Some things that might be useful during app development:
+
+#### JS console / inspector
+
+Current builds have a WebKitDeveloperExtras option set to true in the preferences (this is set in HIAppDelegate). This means that you can right click inside any app, choose "Inspect" and you get access to the standard WebKit developer console, where you can play with the API, check error messages etc. If the default setting is changed in the future, you can always override it with:
+
+`defaults write com.grabhive.Hive WebKitDeveloperExtras TRUE`
+
+#### Working on unpacked app files
+
+It would be pretty inconvenient to rebuild the .hiveapp archive after every change - fortunately, you don't have to do that. If an app bundle in Hive's Applications folder (`~/Library/Application Support/Hive/Applications`) is replaced with a directory with extracted contents, the app will work exactly the same as if it was compressed. That way you can edit the app files, reload them inside Hive and see the new code in action immediately.
+
+You can even add new apps to Hive's Applications list by copying an app directory to the Applications directory mentioned above and using the "Rebuild application list" tool (in top menu: Tools > Debugging Tools…) to rescan the directory.
