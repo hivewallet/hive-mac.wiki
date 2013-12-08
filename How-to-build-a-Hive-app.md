@@ -42,7 +42,7 @@ List of fields that can be included in the JSON:
 * **homepage: string** *(optional)* - currently unused, but if you set it we might use it later
 * **charity: boolean** *(optional)* - currently unused, but if you're creating an app that lets people donate Bitcoin to a charity, set this to `true`; this will tell us that we shouldn't deduct transaction fees from transactions made from this app in the future
 * **tor: string** *(optional)* - currently unused, but we plan to use this value in the future to determine if this app should use Tor connections; set this to `"allow"`, `"require"` or `"disable"` (default is `"allow"`)
-
+* **accessedHosts: array[string]** *(optional)* - lists all hostnames that the app wants to access using [`bitcoin.makeRequest`](https://github.com/hivewallet/hive-osx/wiki/API#sending-proxied-requests-to-web-apis)
 
 ### Index page
 
