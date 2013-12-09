@@ -39,9 +39,11 @@ Arguments:
 
 * callback: function *(required)* - will be called with arguments:
   - info: hash - information about the system:
+      - version: string - current Hive version (e.g. "0.9")
+      - buildNumber: string - current Hive build (e.g. "2013120901")
       - decimalSeparator: string - a comma or a dot, depending on user's system locale
-
-In future this will probably include information about user's language and region settings etc.
+      - locale: string - the localization (language) currently used in Hive, e.g. "en" or "zh-Hans"
+      - preferredCurrency: string - user's preferred fiat currency, e.g. "USD"
 
 Example:
 
