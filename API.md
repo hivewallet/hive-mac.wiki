@@ -53,6 +53,53 @@ bitcoin.getSystemInfo(function(info) {
 }
 ```
 
+### Getting information about fiat currency exchange rates
+
+**Subscribing for updates**:
+
+```js
+bitcoin.addExchangeRateListener(callback)
+```
+
+Arguments:
+
+* callback: function *(required)* - will be called with arguments:
+  - currency: string - currency code, e.g. "USD"
+  - exchangeRate: number - value of one Bitcoin in that currency
+
+Note: the callback might be called many times until you remove the listener, and it might not be called at all unless you also call `updateExchangeRate` (see below).
+
+Example:
+
+```js
+bitcoin.addExchangeRateListener(function(currency, amount) {
+  $('#rate').text('1 BTC = ' + amount + ' ' + currency);
+}
+```
+
+**Unsubscribing**:
+
+```js
+bitcoin.removeExchangeRateListener(callback)
+```
+
+Arguments:
+
+* callback: function *(required)* - callback used before in `addExchangeRateListener`
+
+**Triggering an update**:
+
+```js
+bitcoin.updateExchangeRate(currency)
+```
+
+Arguments:
+
+* currency: string *(required)* - currency code
+
+This will trigger a currency exchange rate update and will result in a call to any registered callbacks when the data is available. Note: this might not actually cause any network requests if the client has cached data and it decides it's fresh enough.
+
+
 ### Getting information about previous transactions
 
 ```js
