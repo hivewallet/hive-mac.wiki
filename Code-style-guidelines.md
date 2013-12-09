@@ -24,15 +24,12 @@
     - (NSString *)initWithNibName:(NSString *)name andOwner:(id)owner
     ```
 
-- always put braces on the new line for interface blocks, method bodies, if/else/foreach blocks etc.; one exception: put braces on the same line for block bodies. E.g.:
+- always put braces at the end of the same line for interface blocks, method bodies, if/else/foreach blocks etc.
 
     ```objc
-    if (foo)
-    {
+    if (foo) {
         ...
-    }
-    else
-    {
+    } else {
         ...
     }
 
@@ -44,8 +41,7 @@
 - always put braces around if/else code blocks, even if they only contain one statement, e.g.:
 
     ```objc
-    if (!self.isVisible)
-    {
+    if (!self.isVisible) {
         [self show];
     }
     ```
