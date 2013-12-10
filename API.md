@@ -3,7 +3,7 @@
 ### General rules
 
 * all API calls are currently made through a single top level object named `bitcoin`
-* all methods have a `callback` argument at the end, and will asynchronously return data through this callback (function return value will always be `undefined`)
+* all methods have one or more callback arguments and will asynchronously return data through the callbacks (function return value will always be `undefined`)
 * Bitcoin amounts are always passed through the API as integer values with amounts in satoshi, i.e. 0.5 BTC should be passed as 50000000
 
 ### Getting information about the user
