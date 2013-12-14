@@ -93,4 +93,4 @@ You can even add new apps to Hive's Applications list by copying an app director
 
 Another option is to have the application files in a separate directory outside Hive's folder (e.g. in your "Projects" directory) and make a symlink to that directory from Hive/Applications (e.g. `ln -s ~/Projects/hiveapp-coinbase coinbase`) - that way you can work on the app in your own directory, and you won't have to worry that Hive might delete your code for some reason.
 
-Note: in any case, the name of the bundle file / directory / symlink needs to be the same as the name in the manifest.
+Note: in any case, the name of the bundle file / directory / symlink needs to be the same as the id field in the manifest.
