@@ -67,6 +67,10 @@ If you don't set an expiration date, a session cookie will be set, so it will di
 
 Another method of persisting data could be `localStorage`; unfortunately, at the moment it isn't persisted between sessions and is lost after a restart, so you should not rely on it.
 
+### External links
+
+If you want a link to open a page in an external browser, just set a `target="_blank"` attribute on the link element, link you would normally do to make a link open in a new window.
+
 ### Bundling the app
 
 To load the app into Hive, user needs to download your app files bundled inside a zip archive with the extension changed to `.hiveapp`, and then double-click the bundle in Finder and confirm the action in Hive. When you're ready to release a new version of the app, pack the application inside an archive, rename it and upload it somewhere, e.g. to the "Releases" page in your GitHub repository. We're planning to have a central repository linking all apps to a single place ([watch this ticket](https://github.com/grabhive/hive-osx/issues/56)), but for now users will have to download and install it manually.
@@ -86,3 +90,7 @@ Current builds have a WebKitDeveloperExtras option set to true in the preference
 It would be pretty inconvenient to rebuild the .hiveapp archive after every change - fortunately, you don't have to do that. If an app bundle in Hive's Applications folder (`~/Library/Application Support/Hive/Applications`) is replaced with a directory with extracted contents, the app will work exactly the same as if it was compressed. That way you can edit the app files, reload them inside Hive and see the new code in action immediately.
 
 You can even add new apps to Hive's Applications list by copying an app directory to the Applications directory mentioned above and using the "Rebuild application list" tool (in top menu: Tools > Debugging Tools…) to rescan the directory.
+
+Another option is to have the application files in a separate directory outside Hive's folder (e.g. in your "Projects" directory) and make a symlink to that directory from Hive/Applications (e.g. `ln -s ~/Projects/hiveapp-coinbase coinbase`) - that way you can work on the app in your own directory, and you won't have to worry that Hive might delete your code for some reason.
+
+Note: in any case, the name of the bundle file / directory / symlink needs to be the same as the name in the manifest.
