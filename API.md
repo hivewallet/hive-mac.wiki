@@ -44,6 +44,7 @@ Arguments:
       - decimalSeparator: string - a comma or a dot, depending on user's system locale
       - locale: string - the localization (language) currently used in Hive, e.g. "en" or "zh-Hans"
       - preferredCurrency: string - user's preferred fiat currency, e.g. "USD"
+      - preferredBitcoinFormat: string - user's preferred Bitcoin format (currently "BTC", "mBTC", or "µBTC")
 
 Example:
 
@@ -213,6 +214,47 @@ bitcoin.makeRequest('https://www.bitstamp.net/api/ticker', {
   }
 });
 ```
+
+## Formatting and parsing
+
+The API provides functions for formatting and parsing values according to the user's locale and settings. Use these to present and read user values, never as part of an API call or external protocol.
+
+```js
+bitcoin.userStringForSatoshiValue(value)
+```
+
+Arguments:
+
+* value: number *(required)* - satoshi amount
+* returns: string - the amount formatted as preferred by the user
+
+```js
+bitcoin.satoshiFromUserString(string)
+```
+
+Arguments:
+
+* string: string *(required)* - string to convert to a satoshi amount
+* returns: string - the satoshi amount
+
+```js
+bitcoin.userStringForCurrencyValue(value, currency)
+```
+
+Arguments:
+
+* value: number *(required)* - value to format
+* currency: string *(optional)* - currency code (affects the number of decimal places, defaults to preferred currency)
+* returns: string - the value formatted as preferred by the user for this currency
+
+```js
+bitcoin.valueFromUserString(string)
+```
+
+Arguments:
+
+* string: string *(required)* - string to convert to a number
+* returns: string - the number
 
 ## Testing the API
 
