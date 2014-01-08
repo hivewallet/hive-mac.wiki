@@ -6,13 +6,13 @@
 
 ### For Hive developers
 
-[Coding style guidelines](https://github.com/grabhive/hive-osx/wiki/Code-style-guidelines)
+[Coding style guidelines](https://github.com/hivewallet/hive-osx/wiki/Code-style-guidelines)
 
 [Release process](https://github.com/hivewallet/hive-osx/wiki/Release-process)
 
 ### For translators
 
-[I18n (internationalization) guide](https://github.com/grabhive/hive-osx/wiki/I18n-guide)
+[I18n (internationalization) guide](https://github.com/hivewallet/hive-osx/wiki/I18n-guide)
 
 ### For users
 
@@ -20,4 +20,4 @@
 
 ### Other
 
-[People we need](https://github.com/grabhive/hive-osx/wiki/People-we-need)
+[People we need](https://github.com/hivewallet/hive-osx/wiki/People-we-need)
