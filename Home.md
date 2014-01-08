@@ -10,8 +10,14 @@
 
 [Release process](https://github.com/hivewallet/hive-osx/wiki/Release-process)
 
-### Other
+### For translators
 
 [I18n (internationalization) guide](https://github.com/grabhive/hive-osx/wiki/I18n-guide)
+
+### For users
+
+[Sending Bitcoin from a pending transaction](https://github.com/hivewallet/hive-osx/wiki/Sending-Bitcoin-from-a-pending-transaction)
+
+### Other
 
 [People we need](https://github.com/grabhive/hive-osx/wiki/People-we-need)
