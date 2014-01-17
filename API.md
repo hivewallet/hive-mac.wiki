@@ -235,7 +235,7 @@ bitcoin.satoshiFromUserString(string)
 Arguments:
 
 * string: string *(required)* - string to convert to a satoshi amount
-* returns: string - the satoshi amount
+* returns: number - the satoshi amount
 
 ```js
 bitcoin.userStringForCurrencyValue(value, currency)
@@ -254,7 +254,7 @@ bitcoin.valueFromUserString(string)
 Arguments:
 
 * string: string *(required)* - string to convert to a number
-* returns: string - the number
+* returns: number - the number
 
 ## Testing the API
 
