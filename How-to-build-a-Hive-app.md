@@ -87,7 +87,7 @@ Current builds have a WebKitDeveloperExtras option set to true in the preference
 
 #### Working on unpacked app files
 
-It would be pretty inconvenient to rebuild the .hiveapp archive after every change - fortunately, you don't have to do that. If an app bundle in Hive's Applications folder (`~/Library/Application Support/Hive/Applications`) is replaced with a directory with extracted contents, the app will work exactly the same as if it was compressed. That way you can edit the app files, reload them inside Hive and see the new code in action immediately.
+It would be pretty inconvenient to rebuild the .hiveapp archive after every change - fortunately, you don't have to do that. If an app bundle in Hive's Applications folder (`~/Library/Application Support/Hive/Applications` for the main network, `~/Library/Application Support/HiveTest/Applications` for testnet) is replaced with a directory with extracted contents, the app will work exactly the same as if it was compressed. That way you can edit the app files, reload them inside Hive and see the new code in action immediately.
 
 You can even add new apps to Hive's Applications list by copying an app directory to the Applications directory mentioned above and using the "Rebuild application list" tool (in top menu: Tools > Debugging Tools…) to rescan the directory.
 
