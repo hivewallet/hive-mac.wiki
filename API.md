@@ -180,7 +180,7 @@ bitcoin.makeRequest(url, options)
 
 This can be used to connect to web APIs that don't support access from in-browser Javascript using methods like JSON or CORS. When you call this method, Hive will make an HTTP request to the given URL in native code on behalf of the app and will return the results to the callback functions set in the `options` hash. This lets you bypass same-origin policy restrictions, because the request doesn't have access to any user cookies.
 
-For security reasons, you need to declare all hostnames to which you want to connect this way in the [application manifest](https://github.com/hivewallet/hive-osx/wiki/How-to-build-a-Hive-app#manifest-file).
+For security reasons, you need to declare all hostnames to which you want to connect this way in the [application manifest](https://github.com/hivewallet/hive-osx/wiki/How-to-build-a-Hive-app#wiki-manifest-file).
 
 Arguments:
 
