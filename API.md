@@ -43,6 +43,7 @@ Arguments:
       - buildNumber: string - current Hive build (e.g. "2013120901")
       - decimalSeparator: string - a comma or a dot, depending on user's system locale
       - locale: string - the localization (language) currently used in Hive, e.g. "en" or "zh-Hans"
+      - availableCurrencies: array of strings - display currencies available to the users (with exchange rates, etc.)
       - preferredCurrency: string - user's preferred fiat currency, e.g. "USD"
       - preferredBitcoinFormat: string - user's preferred Bitcoin format (currently "BTC", "mBTC", or "µBTC")
 
