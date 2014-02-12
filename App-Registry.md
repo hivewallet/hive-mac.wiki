@@ -1,4 +1,4 @@
-This acts as the registry for Hive apps. Apps registered here will be automatically available for download and install in the *yet to be built* Hive App Store.
+This acts as the registry for Hive apps. Apps registered here will be automatically available in [Hive App Store](https://github.com/hivewallet/app-store).
 
 - [all4btc](https://github.com/hivewallet/hiveapp-all4btc.git)
 - [BitCoinstore](https://github.com/hivewallet/hiveapp-bitcoinstore.git)
