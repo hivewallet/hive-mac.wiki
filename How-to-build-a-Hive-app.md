@@ -10,12 +10,12 @@ A Hive app needs to have:
 * an `index.html` file, in the same place
 * an icon file
 
-An app can also contain additional helper files, like scripts, stylesheets and images, which you can place anywhere inside the app directory. You can also use JavaScript, `<script>` or `<link>` tags to load any remote resources, but we recommend keeping resources inside the bundle for faster loading (e.g. bundle a `jquery.js` inside the app instead of loading it from a CDN). 
+Additional assets like like scripts, stylesheets and images can be place anywhere inside the app directory. Remote resources may be loaded via xhr, `<script>` or `<link>` but for responsive user experience we recommend keeping all assets inside the bundle (e.g. bundle jquery.js with the app rather than loading it from a CDN).
 
 
 ### Manifest file
 
-The manifest file includes various metadata about the application. It should contain a single JSON hash that looks like this:
+Every Hive app is described by a `manifest.json` file, which may look like the following:
 
 ```json
 {
