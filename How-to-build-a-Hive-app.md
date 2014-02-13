@@ -1,7 +1,6 @@
 Hive apps are made with HTML, CSS and JavaScript. They're basically just websites with JavaScript code, running in an embedded browser inside the Hive window. You can use most features you'd expect from a standard modern web browser.
 
-If you need to check Hive version for some reason, the user agent string will include "Hive/hive_version_number" at the end, e.g. "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_8_5) AppleWebKit/536.30.1 (KHTML, like Gecko) Hive/0.9".
-
+We recommend using the [Hive Toolbelt](https://github.com/hivewallet/toolbelt) for getting started quickly with everything you need to build Hive apps. 
 
 ### App structure
 
@@ -94,3 +93,7 @@ You can even add new apps to Hive's Applications list by copying an app director
 Another option is to have the application files in a separate directory outside Hive's folder (e.g. in your "Projects" directory) and make a symlink to that directory from Hive/Applications (e.g. `ln -s ~/Projects/hiveapp-coinbase coinbase`) - that way you can work on the app in your own directory, and you won't have to worry that Hive might delete your code for some reason.
 
 Note: in any case, the name of the bundle file / directory / symlink needs to be the same as the id field in the manifest.
+
+#### Hive version
+
+If you need to check Hive version for some reason, the user agent string will include "Hive/hive_version_number" at the end, e.g. "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_8_5) AppleWebKit/536.30.1 (KHTML, like Gecko) Hive/0.9".
