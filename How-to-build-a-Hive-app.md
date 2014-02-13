@@ -1,4 +1,4 @@
-Hive apps are made with HTML, CSS and JavaScript. They're basically just websites with JavaScript code, running in an embedded browser inside the Hive window. You can use most features you'd expect from a standard modern web browser.
+Hive apps are made with HTML, CSS and JavaScript, running in an embedded browser inside the Hive window. You can use most features you'd expect from a standard modern web browser.
 
 We recommend using the [Hive Toolbelt](https://github.com/hivewallet/toolbelt) for getting started quickly with everything you need to build Hive apps. 
 
@@ -10,7 +10,7 @@ A Hive app needs to have:
 * an `index.html` file, in the same place
 * an icon file
 
-It can also contain additional helper files like scripts, stylesheets and images, which you can place anywhere inside the app directory. You can also use JavaScript, `<script>` or `<link>` tags to load any remote resources, but it's recommended that you keep as much of the app as possible inside the bundle for faster loading (e.g. bundle a `jquery.js` inside the app instead of loading it from a CDN). 
+It can also contain additional helper files like scripts, stylesheets and images, which you can place anywhere inside the app directory. You can also use JavaScript, `<script>` or `<link>` tags to load any remote resources. But we recommend keeping resources inside the bundle for faster loading (e.g. bundle a `jquery.js` inside the app instead of loading it from a CDN). 
 
 
 ### Manifest file
@@ -31,27 +31,27 @@ The manifest file includes various metadata about the application. It should con
 
 List of fields that can be included in the JSON:
 
-* **id: string** *(required)* - a string that uniquely identifies the app; there can't be two apps with the same ID, so domain-style IDs like "com.company.product" are recommended
-* **version: string** *(required)* - current version of the app - in future we'll have some kind of auto-update feature in Hive that will check app repositories and download new versions if the current version is lower than the one in the repo
-* **name: string** *(required)* - this will be shown on the "Apps" screen below the icon, make sure it isn't too long
+* **id: string** *(required)* - a string that uniquely identifies the app. There can't be two apps with the same ID, so domain-style IDs like "com.company.product" are recommended
+* **version: string** *(required)* - current version of the app. In future we'll have some kind of auto-update feature in Hive that will check app repositories and download new versions if the current version is lower than the one in the repo
+* **name: string** *(required)* - this will be shown on the "Apps" screen below the icon. Make sure it isn't too long
 * **author: string** *(required)* - your name
 * **contact: string** *(required)* - your email address
-* **description: string** *(required)* - currently unused, but we're planning to use it later; make it 1-2 sentences long
+* **description: string** *(required)* - currently unused. But we're planning to use it later; make it 1-2 sentences long
 * **icon: string** *(required)* - name of the file storing the icon to be shown on the "Apps" screen
-* **homepage: string** *(optional)* - currently unused, but if you set it we might use it later
-* **charity: boolean** *(optional)* - currently unused, but if you're creating an app that lets people donate Bitcoin to a charity, set this to `true`; this will tell us that we shouldn't deduct transaction fees from transactions made from this app in the future
-* **tor: string** *(optional)* - currently unused, but we plan to use this value in the future to determine if this app should use Tor connections; set this to `"allow"`, `"require"` or `"disable"` (default is `"allow"`)
+* **homepage: string** *(optional)* - currently unused. But if you set it we might use it later
+* **charity: boolean** *(optional)* - currently unused. But if you're creating an app that lets people donate Bitcoin to a charity, set this to `true`. This will tell us that we shouldn't deduct transaction fees from transactions made from this app in the future
+* **tor: string** *(optional)* - currently unused. But we plan to use this value in the future to determine if this app should use Tor connections; set this to `"allow"`, `"require"` or `"disable"` (default is `"allow"`)
 * **accessedHosts: array[string]** *(optional)* - lists all hostnames that the app wants to access using [`bitcoin.makeRequest`](https://github.com/hivewallet/hive-osx/wiki/API#sending-proxied-requests-to-web-apis)
 
 ### Index page
 
-The `index.html` file is the entry point to your app. It should render the app's main view, load necessary scripts and stylesheets, and so on. Remember that the Hive window has proportions and dimensions similar to a mobile phone screen, so you should design this page like a mobile website. Don't assume any specific dimensions - be prepared for page width between approximately 300px and 500px and height from 400px to 800px or more.
+The `index.html` file is the entry point to your app. It should render the app's main view, load necessary scripts and stylesheets, and so on. Remember that the Hive window has proportions and dimensions similar to a mobile phone screen. So you should design this page like a mobile website. Don't assume any specific dimensions - be prepared for page width between approximately 300px and 500px and height from 400px to 800px or more.
 
 The page is loaded at an HTTP URL - Hive uses internal virtual URLs, which are used to load files that are actually stored inside the app's bundle. Currently the addresses are of the form `http://your_app_name.hiveapp/`, but you should not rely on this as this might change in the future. If possible, you should rather extract the base hostname and URL from `window.location`.
 
 ### JavaScript API
 
-To access user's data and prompt the user to send Bitcoin to a given address, we should use our JavaScript API - check out [our API specification](https://github.com/grabhive/hive-osx/wiki/API).
+To access user's data and prompt the user to send Bitcoin to a given address, use our [JavaScript API](https://github.com/grabhive/hive-osx/wiki/API).
 
 
 ### Data storage
@@ -64,7 +64,7 @@ document.cookie = 'selectedTab=1; expires=' + date.toGMTString();
 
 If you don't set an expiration date, a session cookie will be set, so it will disappear after Hive is restarted.
 
-Another method of persisting data could be `localStorage`; unfortunately, at the moment it isn't persisted between sessions and is lost after a restart, so you should not rely on it.
+Another method of persisting data could be `localStorage`. Unfortunately, at the moment it isn't persisted between sessions and is lost after a restart, so you should not rely on it.
 
 ### External links
 
@@ -72,7 +72,18 @@ If you want a link to open a page in an external browser, just set a `target="_b
 
 ### Bundling the app
 
-To load the app into Hive, user needs to download your app files bundled inside a zip archive with the extension changed to `.hiveapp`, and then double-click the bundle in Finder and confirm the action in Hive. When you're ready to release a new version of the app, pack the application inside an archive, rename it and upload it somewhere, e.g. to the "Releases" page in your GitHub repository. We're planning to have a central repository linking all apps to a single place ([watch this ticket](https://github.com/grabhive/hive-osx/issues/56)), but for now users will have to download and install it manually.
+To release a new version of the app 
+
+1. pack the application into a zip archive
+2. rename it to `.hiveapp`
+3. upload it somewhere, e.g. to the "Releases" page in your GitHub repository
+
+To load the app into Hive, user needs to 
+
+1. download your bundled app files (with extension `.hiveapp`)
+2. double-click the bundle in Finder and confirm the action in Hive. 
+
+We have [a central app registry ](https://github.com/hivewallet/hive-osx/wiki/App-Registry) where you can registry your app. With the next release of our [app store](https://github.com/hivewallet/app-store), users will be able to browse and download apps listed in the registry ([watch this ticket](https://github.com/grabhive/hive-osx/issues/56)). But for now users have to download and install it manually.
 
 ### Development tips
 
@@ -86,13 +97,13 @@ Current builds have a WebKitDeveloperExtras option set to true in the preference
 
 #### Working on unpacked app files
 
-It would be pretty inconvenient to rebuild the .hiveapp archive after every change - fortunately, you don't have to do that. If an app bundle in Hive's Applications folder (`~/Library/Application Support/Hive/Applications` for the main network, `~/Library/Application Support/HiveTest/Applications` for testnet) is replaced with a directory with extracted contents, the app will work exactly the same as if it was compressed. That way you can edit the app files, reload them inside Hive and see the new code in action immediately.
+It would be pretty inconvenient to rebuild the .hiveapp archive after every change - fortunately, you don't have to do that. App bundles are installed in Hive's Applications folder - `~/Library/Application Support/Hive/Applications` for the main network, `~/Library/Application Support/HiveTest/Applications` for testnet. If an app bundle is replaced with a directory with extracted contents, the app will work exactly the same as if it was compressed. That way you can edit the app files, reload them inside Hive and see the new code in action immediately.
 
-You can even add new apps to Hive's Applications list by copying an app directory to the Applications directory mentioned above and using the "Rebuild application list" tool (in top menu: Tools > Debugging Tools…) to rescan the directory.
+You can add new apps to Hive's Applications list by copying an app directory to the Applications directory mentioned above and using the "Rebuild application list" tool (in top menu: Tools > Debugging Tools…) to rescan the directory.
 
-Another option is to have the application files in a separate directory outside Hive's folder (e.g. in your "Projects" directory) and make a symlink to that directory from Hive/Applications (e.g. `ln -s ~/Projects/hiveapp-coinbase coinbase`) - that way you can work on the app in your own directory, and you won't have to worry that Hive might delete your code for some reason.
+Another option is to have the application files in a separate directory outside Hive's folder (e.g. in your "Projects" directory) and make a symlink to that directory from Hive/Applications (e.g. `ln -s ~/Projects/hiveapp-coinbase coinbase`) - that way you can work on the app in your own directory.
 
-Note: in any case, the name of the bundle file / directory / symlink needs to be the same as the id field in the manifest.
+**Important: The name of the bundle file / directory / symlink needs to be the same as the id field in the manifest.**
 
 #### Hive version
 
