@@ -10,7 +10,7 @@ A Hive app needs to have:
 * an `index.html` file, in the same place
 * an icon file
 
-It can also contain additional helper files like scripts, stylesheets and images, which you can place anywhere inside the app directory. You can also use JavaScript, `<script>` or `<link>` tags to load any remote resources. But we recommend keeping resources inside the bundle for faster loading (e.g. bundle a `jquery.js` inside the app instead of loading it from a CDN). 
+An app can also contain additional helper files, like scripts, stylesheets and images, which you can place anywhere inside the app directory. You can also use JavaScript, `<script>` or `<link>` tags to load any remote resources, but we recommend keeping resources inside the bundle for faster loading (e.g. bundle a `jquery.js` inside the app instead of loading it from a CDN). 
 
 
 ### Manifest file
@@ -36,11 +36,11 @@ List of fields that can be included in the JSON:
 * **name: string** *(required)* - this will be shown on the "Apps" screen below the icon. Make sure it isn't too long
 * **author: string** *(required)* - your name
 * **contact: string** *(required)* - your email address
-* **description: string** *(required)* - currently unused. But we're planning to use it later; make it 1-2 sentences long
+* **description: string** *(required)* - currently unused, but we're planning to use it later; make it 1-2 sentences long
 * **icon: string** *(required)* - name of the file storing the icon to be shown on the "Apps" screen
-* **homepage: string** *(optional)* - currently unused. But if you set it we might use it later
-* **charity: boolean** *(optional)* - currently unused. But if you're creating an app that lets people donate Bitcoin to a charity, set this to `true`. This will tell us that we shouldn't deduct transaction fees from transactions made from this app in the future
-* **tor: string** *(optional)* - currently unused. But we plan to use this value in the future to determine if this app should use Tor connections; set this to `"allow"`, `"require"` or `"disable"` (default is `"allow"`)
+* **homepage: string** *(optional)* - currently unused, but if you set it we might use it later
+* **charity: boolean** *(optional)* - currently unused, but if you're creating an app that lets people donate Bitcoin to a charity, set this to `true`. This will tell us that we shouldn't deduct transaction fees from transactions made from this app in the future
+* **tor: string** *(optional)* - currently unused, but we plan to use this value in the future to determine if this app should use Tor connections. Available values are `"allow"`, `"require"` or `"disable"` (default is `"allow"`)
 * **accessedHosts: array[string]** *(optional)* - lists all hostnames that the app wants to access using [`bitcoin.makeRequest`](https://github.com/hivewallet/hive-osx/wiki/API#sending-proxied-requests-to-web-apis)
 
 ### Index page
@@ -83,7 +83,7 @@ To load the app into Hive, user needs to
 1. download your bundled app files (with extension `.hiveapp`)
 2. double-click the bundle in Finder and confirm the action in Hive. 
 
-We have [a central app registry ](https://github.com/hivewallet/hive-osx/wiki/App-Registry) where you can registry your app. With the next release of our [app store](https://github.com/hivewallet/app-store), users will be able to browse and download apps listed in the registry ([watch this ticket](https://github.com/grabhive/hive-osx/issues/56)). But for now users have to download and install it manually.
+We have [a central app registry ](https://github.com/hivewallet/hive-osx/wiki/App-Registry) where you can registry your app. With the next release of our [app store](https://github.com/hivewallet/app-store), users will be able to browse and download apps listed in the registry ([watch this ticket](https://github.com/grabhive/hive-osx/issues/56)). For now users have to download and install it manually.
 
 ### Development tips
 
