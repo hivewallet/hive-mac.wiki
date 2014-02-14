@@ -31,7 +31,7 @@ Every Hive app is described by a `manifest.json` file, which may look like the f
 
 List of fields that can be included in the JSON:
 
-* **id: string** *(required)* - a string that uniquely identifies the app. There can't be two apps with the same ID, so domain-style IDs like "com.company.product" are recommended
+* **id: string** *(required)* - a string that uniquely identifies the app. There can't be two apps with the same ID, so domain-style IDs like "com.company.product" are recommended. Note that the id must be a valid hostname - it may contain only the ASCII letters 'a' through 'z' (in a case-insensitive manner), the digits '0' through '9', and the hyphen ('-'). See http://en.wikipedia.org/wiki/Hostname#Restrictions_on_valid_host_names for more details.
 * **version: string** *(required)* - current version of the app. In future we'll have some kind of auto-update feature in Hive that will check app repositories and download new versions if the current version is lower than the one in the repo
 * **name: string** *(required)* - this will be shown on the "Apps" screen below the icon. Make sure it isn't too long
 * **author: string** *(required)* - your name
