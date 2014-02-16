@@ -42,6 +42,8 @@ List of fields that can be included in the JSON:
 * **charity: boolean** *(optional)* - currently unused, but if you're creating an app that lets people donate Bitcoin to a charity, set this to `true`. This will tell us that we shouldn't deduct transaction fees from transactions made from this app in the future
 * **tor: string** *(optional)* - currently unused, but we plan to use this value in the future to determine if this app should use Tor connections. Available values are `"allow"`, `"require"` or `"disable"` (default is `"allow"`)
 * **accessedHosts: array[string]** *(optional)* - lists all hostnames that the app wants to access using [`bitcoin.makeRequest`](https://github.com/hivewallet/hive-osx/wiki/API#sending-proxied-requests-to-web-apis)
+* **apiVersionMajor: int** *(required)* - major API version required by the app (currently always 0, see below)
+* **apiVersionMinor: int** *(required)* - minor API version required by the app (see below)
 
 ### Index page
 
@@ -53,6 +55,7 @@ The page is loaded at an HTTP URL - Hive uses internal virtual URLs, which are u
 
 To access user's data and prompt the user to send Bitcoin to a given address, use our [JavaScript API](https://github.com/grabhive/hive-osx/wiki/API).
 
+Minor API versions will only add functionality. Normally only major API versions should ever cause incompatibilities. Therefore, Hive will launch apps if it can provide the *exact* major API version, and *at least* the minor API version.
 
 ### Data storage
 
