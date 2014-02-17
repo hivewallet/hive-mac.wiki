@@ -222,7 +222,7 @@ bitcoin.makeRequest('https://www.bitstamp.net/api/ticker', {
 bitcoin.installApp(url, callback)
 ```
 
-Downloads and installs a .hiveapp from given URL (if user confirms the installation).
+Downloads and installs a .hiveapp from given URL (if user confirms the installation). Only HTTPS URLs are accepted.
 
 Arguments:
 
