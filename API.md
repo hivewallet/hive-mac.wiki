@@ -216,6 +216,37 @@ bitcoin.makeRequest('https://www.bitstamp.net/api/ticker', {
 });
 ```
 
+### Installing other Hive apps
+
+```js
+bitcoin.installApp(url, callback)
+```
+
+Downloads and installs a .hiveapp from given URL (if user confirms the installation).
+
+Arguments:
+
+* url: string *(required)* - location of the .hiveapp file
+* callback: function *(optional)* - will be called with arguments:
+  - err: object - contains an error message if file could not be downloaded or is invalid, otherwise it's set to null
+  - installed: boolean - tells if the application was actually installed in Hive
+
+Example:
+
+```js
+bitcoin.installApp('https://hivewallet.com/apps/coinbase.hiveapp', function(err, installed) {
+  $('.coinbase .status').removeClass('loading');
+
+  if (installed) {
+    $('.coinbase .status').addClass('installed');
+  } else if (err) {
+    alert(err.message);
+  } else {
+    // user cancelled installation - ignore
+  }
+});
+```
+
 ## Formatting and parsing
 
 The API provides functions for formatting and parsing values according to the user's locale and settings. Use these to present and read user values, never as part of an API call or external protocol.
