@@ -6,6 +6,12 @@
 * all methods have one or more callback arguments and will asynchronously return data through the callbacks (function return value will always be `undefined`)
 * Bitcoin amounts are always passed through the API as integer values with amounts in satoshi, i.e. 0.5 BTC should be passed as 50000000
 
+### API version
+
+Current API version is 0.1. You can check that by accessing `bitcoin.apiVersionMajor` and `bitcoin.apiVersionMinor` properties. Minor version will change when new features are added, and major version will only change when there are any major changes that make it incompatible with existing apps.
+
+Apps can specify required major version and minimum minor version in their [manifest](https://github.com/hivewallet/hive-osx/wiki/How-to-build-a-Hive-app#wiki-manifest-file) - if the current Hive version doesn't match, user will get an error message when trying to run the app.
+
 ### Getting information about the user
 
 ```js
