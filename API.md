@@ -253,6 +253,8 @@ bitcoin.installApp('https://hivewallet.com/apps/coinbase.hiveapp', function(err,
 });
 ```
 
+API version: 0.1+
+
 ## Formatting and parsing
 
 The API provides functions for formatting and parsing values according to the user's locale and settings. Use these to present and read user values, never as part of an API call or external protocol.
