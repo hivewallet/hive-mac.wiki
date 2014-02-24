@@ -6,6 +6,7 @@ This acts as the registry for Hive apps. Apps registered here will be automatica
 - [BitCoinstore](https://github.com/hivewallet/hiveapp-bitcoinstore.git)
 - [BitPremier](https://github.com/hivewallet/hiveapp-bitpremier.git)
 - [BitStamp](https://github.com/hivewallet/hiveapp-bitstamptrader.git)
+- [Coinbase](https://github.com/hivewallet/hiveapp-coinbase.git)
 - [coinforest](https://github.com/hivewallet/hiveapp-coinforest.git)
 - [Cointagion](https://github.com/hivewallet/hiveapp-cointagion.git)
 - [LocalBitcoins](https://github.com/hivewallet/hiveapp-localbitcoins.git)
