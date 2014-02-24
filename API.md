@@ -8,7 +8,7 @@
 
 ### API version
 
-Current API version is 0.1. You can check that by accessing `bitcoin.apiVersionMajor` and `bitcoin.apiVersionMinor` properties. Minor version will change when new features are added, and major version will only change when there are any major changes that make it incompatible with existing apps.
+Current API version is 0.2. You can check that by accessing `bitcoin.apiVersionMajor` and `bitcoin.apiVersionMinor` properties. Minor version will change when new features are added, and major version will only change when there are any major changes that make it incompatible with existing apps.
 
 Apps can specify required major version and minimum minor version in their [manifest](https://github.com/hivewallet/hive-osx/wiki/How-to-build-a-Hive-app#wiki-manifest-file) - if the current Hive version doesn't match, user will get an error message when trying to run the app.
 
@@ -126,7 +126,7 @@ Arguments:
       - inputAddresses: array[string]
       - outputAddresses: array[string]
 
-If transaction can't be found, the callback will return `null`. If transaction ID is not even a valid ID, it should also return `null` (currently it crashes Hive, see <https://github.com/grabhive/BitcoinKit/issues/8>).
+If transaction can't be found or the ID is invalid, the callback will return `null`.
 
 At the moment one of the `inputAddresses`/`outputAddresses` arrays will contain one address (the address to which you've sent or from which you've received Bitcoin) and the other will be empty. This will be changed in the future.
 
@@ -254,6 +254,35 @@ bitcoin.installApp('https://hivewallet.com/apps/coinbase.hiveapp', function(err,
 ```
 
 API version: 0.1+
+
+
+### Getting information about installed applications
+
+```js
+bitcoin.getApplication(applicationId, callback)
+```
+
+Arguments:
+
+* applicationId: string *(required)* - ID of the application
+* callback: function *(required)* - will be called with the application manifest JSON in response
+
+If application with given id is not installed, the callback will return `null`.
+
+Example:
+
+```js
+bitcoin.getApplication('com.hivewallet.coinbase', function(app) {
+  if (app) {
+    alert("Coinbase app is installed (version " + app.version + ").");
+  } else {
+    alert("Coinbase app is not installed.");
+  }
+});
+```
+
+API version: 0.2+
+
 
 ## Formatting and parsing
 
