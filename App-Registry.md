@@ -1,6 +1,7 @@
 This acts as the registry for Hive apps. Apps registered here will be automatically available in [Hive App Store](https://github.com/hivewallet/app-store).
 
 - [all4btc](https://github.com/hivewallet/hiveapp-all4btc.git)
+- [BetCoin Prize](https://github.com/betcn/hiveapp-prize.git)
 - [BitCoinstore](https://github.com/hivewallet/hiveapp-bitcoinstore.git)
 - [BitPremier](https://github.com/hivewallet/hiveapp-bitpremier.git)
 - [BitStamp](https://github.com/hivewallet/hiveapp-bitstamptrader.git)
