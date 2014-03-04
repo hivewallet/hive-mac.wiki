@@ -17,18 +17,17 @@ How to make a new Hive release:
 ## 3. Creating a release on GitHub
 
 * go to https://github.com/hivewallet/hive-osx/releases and click "Draft a new release"
-* enter the long version number in the tag field and again in the name field
+* enter the version number (e.g. 1.2) in the tag field and again in the name field
 * make a list describing what things have been changed in this release
-* select "this is a pre-release"
 * drag the zip file to the designated area
 * click "publish release"
 
-## 4. Adding the release to Sparkle appcast
+## 4. Updating the Sparkle appcast and the site
 
 * use the [`generate_appcast_code.rb`](https://github.com/hivewallet/hive-osx/blob/master/generate_appcast_code.rb) script to generate XML code for the appcast
-* open the `hive-osx-appcast.xml` file in grabhive.com project and paste the code inside the `<channel>` block, below `<language>`
-* paste the zip download link to `index.haml`
-* deploy it to the server with `bundle exec middleman deploy` (ask Kuba for password ;)
+* open the `hive-osx-appcast.xml` file in hivewallet.com project and paste the code inside the `<channel>` block, below `<language>`
+* paste the new zip download link in the right place in `index.jade`
+* push it to the repo and ask Taylor to deploy
 
 ## 5. Validating the release
 
@@ -36,7 +35,6 @@ How to make a new Hive release:
 * select "Check for updates" from the menu, check if the release notes window appeared
 * confirm the update, wait until it downloads and check if it extracts and restarts properly (it wouldn't if e.g. you've messed up the DSA signature somehow)
 * check if it's the right version
-* push the changes to the grabhive.com repo
 
 ## 6. Create a post about the release
 
