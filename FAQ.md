@@ -6,6 +6,16 @@ We're trying to get a certificate from Apple, but it's taking much longer than w
 
 ---
 
+### Using Hive
+
+#### How long does the sync take? Does Hive download the whole blockchain like BitcoinQT?
+
+Hive is an SPV client, so it only downloads block headers - like e.g. Multibit or Electrum. This should take between a few minutes and half an hour depending in your connection and machine.
+
+If you're worried that something's wrong with the sync, open the Tools > Debugging Tools dialog, and at the bottom of it there's a progress bar that shows the sync progress.
+
+---
+
 ### Password & encryption
 
 #### Hive is asking me for a password to unlock or send money, where do I set the password?
