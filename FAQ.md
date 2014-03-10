@@ -4,6 +4,7 @@
 
 We're trying to get a certificate from Apple, but it's taking much longer than we expected... when we complete the process, this warning will go away. For now, you have to open Hive by right-clicking the icon and choosing "Open" from the menu (you only have to do this once).
 
+---
 
 ### Using Hive
 
@@ -15,6 +16,7 @@ You set the password in the welcome wizard dialog that you go through at the beg
 
 **You can't.** It says clearly in the wizard: remember or write down this password, because if you lose it, you lose access to your money. None of your data is stored on any remote server controlled by us, the wallet is only stored on your computer in an encrypted form, so if there was any way to unlock the wallet without knowing the password, this means anyone with access to your computer could do that. The whole point of the password is to make sure that only the person who knows the password (i.e. you) can do anything with your Bitcoins - but this means you HAVE to know the password to access them.
 
+---
 
 ### Backups
 
@@ -40,11 +42,11 @@ The Hive data folder is kept in `~/Library/Application Support/Hive`, and it's b
 
 It's not possible to do that from the UI yet. You'll need to create a `Hive` folder manually in `~/Library/Application Support` and copy the files from the backup into that folder. Then start Hive, and it should detect the existing wallet and send you straight to the main window without going through the welcome wizard (note: you'll have to wait a bit for it to resynchronize with the Bitcoin network again).
 
-
 #### How can I export the private key from the wallet?
 
 Right now this it's not possible to do this from the UI. The private key is kept in `bitcoinkit.wallet`, but there's no easy way to extract it. If you're very determined, you might be able to do that using Mike Hearn's [Bitcoinj wallet tool](https://code.google.com/p/bitcoinj/source/browse/tools/wallet-tool).
 
+---
 
 ### Common problems and known issues
 
