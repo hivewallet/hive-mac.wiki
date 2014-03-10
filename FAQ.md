@@ -15,3 +15,41 @@ You set the password in the welcome wizard dialog that you go through at the beg
 
 **You can't.** It says clearly in the wizard: remember or write down this password, because if you lose it, you lose access to your money. None of your data is stored on any remote server controlled by us, the wallet is only stored on your computer in an encrypted form, so if there was any way to unlock the wallet without knowing the password, this means anyone with access to your computer could do that. The whole point of the password is to make sure that only the person who knows the password (i.e. you) can do anything with your Bitcoins - but this means you HAVE to know the password to access them.
 
+
+### Backups
+
+#### Where is the Dropbox backup saved? What is backed up?
+
+By default it's saved in `~/Dropbox/Hive-xxxxx`, where xxxxx is a prefix of your address. If you have an `Apps` folder inside your Dropbox folder, then it's saved there instead. The backup folder contains two files: `bitcoinkit.wallet` (wallet data, including the encrypted private keys) and `Hive.storedata` (database with things like contacts and transaction info).
+
+**Important:** the wallet file in the backup is encrypted with the same password as the original wallet file, so if you forget the password, the backup won't help you (but this also means your coins can't be stolen by just hacking your Dropbox account, which unfortunately happens sometimes).
+
+#### Can I store the Dropbox backup in a different place?
+
+If you want to do that, hold the Alt key when clicking the "Enable" button in the Backup Center - then you will see a save file dialog where you can set the location for the Dropbox backup.
+
+#### Something went wrong with my wallet, but the Dropbox backup is done at startup so it has overwritten my old backup...
+
+Dropbox stores all previous versions of files for at least a month. Open the backup folder in Finder, find the `bitcoinkit.wallet` file, right-click it and select "View Previous Versions" - this should open your Dropbox account in the browser and show you at least a few previous versions of the wallet file. You can then revert to any of the old versions.
+
+#### I want to back up the wallet manually, which files I need to include?
+
+The Hive data folder is kept in `~/Library/Application Support/Hive`, and it's best to back up the whole folder. The most important file is `BitcoinJ.network/bitcoinkit.wallet`, it's the wallet file that keeps your private keys - this is the only thing that's absolutely required to get your coins back.
+
+#### How can I restore the backup on a new computer?
+
+It's not possible to do that from the UI yet. You'll need to create a `Hive` folder manually in `~/Library/Application Support` and copy the files from the backup into that folder. Then start Hive, and it should detect the existing wallet and send you straight to the main window without going through the welcome wizard (note: you'll have to wait a bit for it to resynchronize with the Bitcoin network again).
+
+
+#### How can I export the private key from the wallet?
+
+Right now this it's not possible to do this from the UI. The private key is kept in `bitcoinkit.wallet`, but there's no easy way to extract it. If you're very determined, you might be able to do that using Mike Hearn's [Bitcoinj wallet tool](https://code.google.com/p/bitcoinj/source/browse/tools/wallet-tool).
+
+
+### Common problems and known issues
+
+#### Hive told me it needs to reset the chain file and now my balance shows 0, how can I fix this?
+
+This is a workaround for a problem that happens sometimes, Hive just needs to resynchronize with the Bitcoin network. This should take several minutes (up to half an hour), and when it's done everything should be back to normal. To avoid further problems, avoid sending transactions until it's finished (you can track the progress by checking the progress bar in the Tools > Debugging Tools dialog).
+
+If you want to help us fix this, please send us the log files from `~/Library/Logs/Hive` to macsupport@hivewallet.com.
