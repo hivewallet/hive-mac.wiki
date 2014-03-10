@@ -6,7 +6,7 @@ We're trying to get a certificate from Apple, but it's taking much longer than w
 
 ---
 
-### Using Hive
+### Password & encryption
 
 #### Hive is asking me for a password to unlock or send money, where do I set the password?
 
