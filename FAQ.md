@@ -14,6 +14,14 @@ Hive is an SPV client, so it only downloads block headers - like e.g. Multibit o
 
 If you're worried that something's wrong with the sync, open the Tools > Debugging Tools dialog, and at the bottom of it there's a progress bar that shows the sync progress.
 
+#### I don't want the lock screen to appear all the time, can I disable it?
+
+There is a hidden option you can set to do that - run this command in the terminal:
+
+    defaults write com.hivewallet.Hive LockScreenEnabled -bool NO
+
+We'll probably add a way to do this from inside the application soon.
+
 ---
 
 ### Password & encryption
