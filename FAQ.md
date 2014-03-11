@@ -60,8 +60,12 @@ Right now this it's not possible to do this from the UI. The private key is kept
 
 ### Common problems and known issues
 
+#### What does it mean when there's a "Network connection error" banner?
+
+It means Hive is unable to connect to the Bitcoin network for some reason. Check your network connection, and make sure you can connect to the Internet from other applications (e.g. in the browser). If all other apps seem to work fine, then it might be your firewall - Hive connects to other Bitcoin peers on port 8333, so your system must allow connections on this port. You can also check the newest log file in `~/Library/Logs/Hive`, there should be some error messages at the end that might give you some clues.
+
 #### Hive told me it needs to reset the chain file and now my balance shows 0, how can I fix this?
 
-This is a workaround for a problem that happens sometimes, Hive just needs to resynchronize with the Bitcoin network. This should take several minutes (up to half an hour), and when it's done everything should be back to normal. To avoid further problems, avoid sending transactions until it's finished (you can track the progress by checking the progress bar in the Tools > Debugging Tools dialog).
+This is a workaround for a problem that happens sometimes, Hive just needs to resynchronize with the Bitcoin network. This should take several minutes (up to half an hour), and when it's done everything should be back to normal. To avoid further problems, try not to send any transactions until it's finished (you can track the progress by checking the progress bar in the Tools > Debugging Tools dialog).
 
 If you want to help us fix this, please send us the log files from `~/Library/Logs/Hive` to macsupport@hivewallet.com.
