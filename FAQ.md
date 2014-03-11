@@ -77,3 +77,7 @@ It means Hive is unable to connect to the Bitcoin network for some reason. Check
 This is a workaround for a problem that happens sometimes, Hive just needs to resynchronize with the Bitcoin network. This should take several minutes (up to half an hour), and when it's done everything should be back to normal. To avoid further problems, try not to send any transactions until it's finished (you can track the progress by checking the progress bar in the Tools > Debugging Tools dialog).
 
 If you want to help us fix this, please send us the log files from `~/Library/Logs/Hive` to macsupport@hivewallet.com.
+
+#### Why doesn't Hive let me send a transaction and tells me to wait until others are confirmed?
+
+See: [Sending Bitcoin from a pending transaction](https://github.com/hivewallet/hive-osx/wiki/Sending-Bitcoin-from-a-pending-transaction).
