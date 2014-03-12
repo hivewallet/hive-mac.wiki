@@ -74,7 +74,7 @@ You set the password in the welcome wizard dialog that you go through at the beg
 
 #### How do I reset the password if I forgot it?
 
-**You can't.** It says clearly in the wizard: remember or write down this password, because if you lose it, you lose access to your money. None of your data is stored on any remote server controlled by us, the wallet is only stored on your computer in an encrypted form, so if there was any way to unlock the wallet without knowing the password, this means anyone with access to your computer could do that. The whole point of the password is to make sure that only the person who knows the password (i.e. you) can do anything with your Bitcoins - but this means you HAVE to know the password to access them.
+**You can't.** If you lose the password, you lose access to your money. None of your data is stored on any remote server controlled by us, the wallet is only stored on your computer in an encrypted form, so if there was any way to unlock the wallet without knowing the password, this means anyone with access to your computer could do that. The whole point of the password is to make sure that only the person who knows the password (i.e. you) can do anything with your Bitcoins - but this means you HAVE to know the password to access them.
 
 #### Do you have plans for some kind of two-factor authentication?
 
