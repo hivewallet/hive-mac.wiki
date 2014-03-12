@@ -2,7 +2,7 @@
 
 #### I've downloaded Hive but I can't open it, it says it's from an unidentified developer, what do I do?
 
-We're trying to get a certificate from Apple, but it's taking much longer than we expected... when we complete the process, this warning will go away. For now, you have to open Hive by right-clicking the icon and choosing "Open" from the menu (you only have to do this once).
+We'll add an Apple certificate in the next version, it just took much longer than we expected. For now, you have to open Hive by right-clicking the icon and choosing "Open" from the menu (you only have to do this once).
 
 #### I don't have a Mac, are there versions of Hive for other platforms (Windows, Linux)?
 
