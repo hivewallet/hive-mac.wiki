@@ -20,7 +20,7 @@ Probably not. Adding it to the App Store would make us too dependent on Apple, i
 
 #### Why do I need to install Java?
 
-The backend part (wallet management, network connections etc.) is handled by [bitcoinj](https://code.google.com/p/bitcoinj), which is a Java library. We chose it because it was (and probably still is) the most mature SPV implementation of a Bitcoin client. The UI is completely native though, written in ObjC using Apple's SDKs and frameworks.
+The backend part (wallet management, network connections etc.) is handled by [bitcoinj](https://code.google.com/p/bitcoinj), which is a Java library. We've chosen it because it was (and probably still is) the most mature SPV implementation of a Bitcoin client. The UI is completely native though, written in ObjC using Apple's SDKs and frameworks.
 
 ---
 
@@ -46,7 +46,7 @@ Right now you can't. We're planning to switch to a BIP32 HD wallet soon [(#106)]
 
 #### Where does the change go when I send a transaction?
 
-The change goes back to the same address. This will change once we switch to an HD wallet.
+The change goes back to the same address. Once we switch to an HD wallet, we'll be able to generate new addresses for the change.
 
 #### Can I export the wallet to another wallet app, or import a wallet from another app?
 
