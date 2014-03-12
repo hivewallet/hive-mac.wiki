@@ -96,6 +96,10 @@ Right now this it's not possible to do this from the UI. The private key is kept
 
 ### Common problems and known issues
 
+#### I can't update from 1.0 or beta version, I get an error when checking for updates
+
+Sorry, we have a problem with the old domain grabhive.com that broke the updates feed... Please download the latest version from [hivewallet.com](https://hivewallet.com), after that new updates should work fine.
+
 #### What does it mean when there's a "Network connection error" banner?
 
 It means Hive is unable to connect to the Bitcoin network for some reason. Check your network connection, and make sure you can connect to the Internet from other applications (e.g. in the browser). If all other apps seem to work fine, then it might be your firewall - Hive connects to other Bitcoin peers on port 8333, so your system must allow connections on this port. You can also check the newest log file in `~/Library/Logs/Hive`, there should be some error messages at the end that might give you some clues.
