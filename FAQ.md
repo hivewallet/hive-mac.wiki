@@ -56,6 +56,12 @@ The only thing that's actually encrypted in the wallet file is the private key. 
 
 All the wallet management code, including encryption/decryption algorithms, is provided by [bitcoinj](https://code.google.com/p/bitcoinj), a popular Java Bitcoin library written by Mike Hearn and used in multiple wallet apps.
 
+#### How safe it is?
+
+It's probably as safe as you can get with a desktop wallet. We all keep some of our bitcoins in our Hive wallets, and some of us use it every day to make transactions. That said, you need to make sure that your password is reasonably complex, but also that you don't forget it - remember, if you forget the password, we won't be able to help you.
+
+It's also not recommended to keep any significant sums of money in any hot wallet (whether it's online or desktop-based) - with a desktop wallet, there's always the risk of getting your computer compromised with a [malware](http://www.macrumors.com/2014/02/27/bitcoin-trojan-angry-birds). If you have a lot of bitcoins, move some of them to a [cold storage](#wiki-can-i-use-hive-to-create-a-cold-storage-wallet).
+
 ---
 
 ### Backups
