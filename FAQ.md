@@ -110,7 +110,7 @@ If you want to do that, hold the Alt key when clicking the "Enable" button in th
 
 Dropbox stores all previous versions of files for at least a month. Open the backup folder in Finder, find the `bitcoinkit.wallet` file, right-click it and select "View Previous Versions" - this should open your Dropbox account in the browser and show you at least a few previous versions of the wallet file. You can then revert to any of the old versions.
 
-#### I want to back up the wallet manually, which files I need to include?
+#### I want to back up the wallet manually, which files do I need to include?
 
 The Hive data folder is kept in `~/Library/Application Support/Hive`, and it's best to back up the whole folder. The most important file is `BitcoinJ.network/bitcoinkit.wallet`, it's the wallet file that keeps your private keys - this is the only thing that's absolutely required to get your coins back.
 
@@ -126,7 +126,7 @@ Right now this it's not possible to do this from the UI. The private key is kept
 
 ### Common problems and known issues
 
-#### I can't update from 1.0 or beta version, I get an error when checking for updates
+#### I can't update from 1.0 or beta version, I get an error when checking for updates.
 
 Sorry, we have a problem with the old domain grabhive.com that broke the updates feed... Please download the latest version from [hivewallet.com](https://hivewallet.com), after that new updates should work fine.
 
