@@ -6,7 +6,6 @@ This acts as the registry for Hive apps. Apps registered here will be automatica
 - [BitStamp](https://github.com/hivewallet/hiveapp-bitstamptrader.git)
 - [Coinbase](https://github.com/hivewallet/hiveapp-coinbase.git)
 - [coinforest](https://github.com/hivewallet/hiveapp-coinforest.git)
-- [Cointagion](https://github.com/hivewallet/hiveapp-cointagion.git)
 - [Minefield](https://github.com/hivewallet/hiveapp-minefield.git)
 - [Mobile Recharge](https://github.com/s-a-y/mobile-recharge.hiveapp.git)
 - [Mt.Gox](https://github.com/hivewallet/hiveapp-mtgox.git)
