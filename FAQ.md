@@ -26,6 +26,10 @@ We'll probably add a way to do this from inside the application soon [(#331)](ht
 
 Right now you can't. We're planning to switch to a BIP32 HD wallet soon [(#106)](https://github.com/hivewallet/hive-osx/issues/106), that will make it possible to generate new addresses for each transaction, and potentially also dividing the coins into subwallets.
 
+#### Where does the change go when I send a transaction?
+
+The change goes back to the same address. This will change once we switch to an HD wallet.
+
 #### Can I export the wallet to another wallet app, or import a wallet from another app?
 
 At the moment it's not possible.
@@ -45,6 +49,10 @@ We've had a few discussions about this, but we don't have any specific plans.
 #### Are there versions of Hive for other platforms (Windows, Linux)?
 
 We'd love to make one, but we'd have to find a good developer that would want to work with us on the port. If you have the necessary skills and you're interested in joining us, let us know.
+
+#### What about iOS?
+
+Again, we'd love to make an iPhone version, but seeing how [Apple rejects all Bitcoin wallets](http://www.wired.com/wiredenterprise/2014/02/watch-working-iphones) from the App Store, this doesn't seem to make sense at the moment. We're still hoping they will change their opinion about this in the future.
 
 ---
 
