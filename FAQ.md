@@ -4,6 +4,18 @@
 
 We're trying to get a certificate from Apple, but it's taking much longer than we expected... when we complete the process, this warning will go away. For now, you have to open Hive by right-clicking the icon and choosing "Open" from the menu (you only have to do this once).
 
+#### I don't have a Mac, are there versions of Hive for other platforms (Windows, Linux)?
+
+We'd love to make one, but we'd have to find a good developer that would want to work with us on the port. If you have the necessary skills and you're interested in joining us, let us know.
+
+#### What about iOS?
+
+Again, we'd love to make an iPhone version, but seeing how [Apple rejects all Bitcoin wallets](http://www.wired.com/wiredenterprise/2014/02/watch-working-iphones) from the App Store, this doesn't seem to make sense at the moment. We're still hoping they will change their opinion about this in the future.
+
+#### Will I be able to download Hive from Mac App Store?
+
+Probably not. Adding it to the App Store would make us too dependent on Apple, if we managed to get there at all (see previous question).
+
 ---
 
 ### Using Hive
@@ -45,14 +57,6 @@ We don't have any plans to add such feature at the moment. Try [Electrum](https:
 #### Does Hive support altcoins, e.g. Dogecoin?
 
 We've had a few discussions about this, but we don't have any specific plans.
-
-#### Are there versions of Hive for other platforms (Windows, Linux)?
-
-We'd love to make one, but we'd have to find a good developer that would want to work with us on the port. If you have the necessary skills and you're interested in joining us, let us know.
-
-#### What about iOS?
-
-Again, we'd love to make an iPhone version, but seeing how [Apple rejects all Bitcoin wallets](http://www.wired.com/wiredenterprise/2014/02/watch-working-iphones) from the App Store, this doesn't seem to make sense at the moment. We're still hoping they will change their opinion about this in the future.
 
 ---
 
