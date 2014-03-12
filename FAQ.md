@@ -50,6 +50,12 @@ You set the password in the welcome wizard dialog that you go through at the beg
 
 Two-factor authentication in the traditional sense (SMS codes) doesn't make sense in a desktop wallet, since all your data is kept on your own computer, not somewhere on our server. That said, we'd love to add support for [Trezor](http://www.bitcointrezor.com) at some point in the future, which would have a similar effect for security, but we don't have any roadmap for this yet.
 
+#### How is the wallet encrypted?
+
+The only thing that's actually encrypted in the wallet file is the private key. It's encrypted with a symmetric AES key generated on the fly from the password you enter using Scrypt algorithm. When you enter the password later, Hive generates the AES key again and decrypts the private key temporarily in memory.
+
+All the wallet management code, including encryption/decryption algorithms, is provided by [bitcoinj](https://code.google.com/p/bitcoinj), a popular Java Bitcoin library written by Mike Hearn and used in multiple wallet apps.
+
 ---
 
 ### Backups
