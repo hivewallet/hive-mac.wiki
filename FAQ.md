@@ -12,9 +12,15 @@ We'd love to make one, but we'd have to find a good developer that would want to
 
 Again, we'd love to make an iPhone version, but seeing how [Apple rejects all Bitcoin wallets](http://www.wired.com/wiredenterprise/2014/02/watch-working-iphones) from the App Store, this doesn't seem to make sense at the moment. We're still hoping they will change their opinion about this in the future.
 
+However, we've started working on an Android app, which should be available sometime in spring.
+
 #### Will I be able to download Hive from Mac App Store?
 
 Probably not. Adding it to the App Store would make us too dependent on Apple, if we managed to get there at all (see previous question).
+
+#### Why do I need to install Java?
+
+The backend part (wallet management, network connections etc.) is handled by [bitcoinj](https://code.google.com/p/bitcoinj), which is a Java library. We chose it because it was (and probably still is) the most mature SPV implementation of a Bitcoin client. The UI is completely native though, written in ObjC using Apple's SDKs and frameworks.
 
 ---
 
