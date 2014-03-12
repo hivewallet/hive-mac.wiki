@@ -20,7 +20,7 @@ There is a hidden option you can set to do that - run this command in the termin
 
     defaults write com.hivewallet.Hive LockScreenEnabled -bool NO
 
-We'll probably add a way to do this from inside the application soon.
+We'll probably add a way to do this from inside the application soon. [(#331)](https://github.com/hivewallet/hive-osx/issues/331)
 
 ---
 
