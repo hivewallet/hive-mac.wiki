@@ -26,13 +26,25 @@ We'll probably add a way to do this from inside the application soon [(#331)](ht
 
 Right now you can't. We're planning to switch to a BIP32 HD wallet soon [(#106)](https://github.com/hivewallet/hive-osx/issues/106), that will make it possible to generate new addresses for each transaction, and potentially also dividing the coins into subwallets.
 
+#### Can I export the wallet to another wallet app, or import a wallet from another app?
+
+At the moment it's not possible.
+
+#### Can I use the same Hive wallet on multiple computers?
+
+It's theoretically possible but it's not something we officially support. You could achieve this by manually copying the Hive data folder to another computer (though things like your contact list won't be synced).
+
 #### Can I use Hive to create a cold storage wallet?
 
 We don't have any plans to add such feature at the moment. Try [Electrum](https://electrum.org) or [Armory](https://bitcoinarmory.com/about/using-our-wallet) if you want to create a cold storage.
 
 #### Does Hive support altcoins, e.g. Dogecoin?
 
-We've had a few discussions about this, but we don't have any specific plans at the moment.
+We've had a few discussions about this, but we don't have any specific plans.
+
+#### Are there versions of Hive for other platforms (Windows, Linux)?
+
+We'd love to make one, but we'd have to find a good developer that would want to work with us on the port. If you have the necessary skills and you're interested in joining us, let us know.
 
 ---
 
