@@ -10,7 +10,7 @@ We'd love to make one, but we'd have to find a good developer that would want to
 
 #### What about iOS?
 
-Again, we'd love to make an iPhone version, but seeing how [Apple rejects all Bitcoin wallets](http://www.wired.com/wiredenterprise/2014/02/watch-working-iphones) from the App Store, this doesn't seem to make sense at the moment. We're still hoping they will change their opinion about this in the future.
+We'd love to make an iPhone version too, but seeing how [Apple rejects all Bitcoin wallets](http://www.wired.com/wiredenterprise/2014/02/watch-working-iphones) from the App Store, this doesn't seem to make sense at the moment. We're still hoping they will change their opinion about this in the future.
 
 However, we've started working on an Android app, which should be available sometime in spring.
 
