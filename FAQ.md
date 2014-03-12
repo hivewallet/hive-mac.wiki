@@ -20,7 +20,19 @@ There is a hidden option you can set to do that - run this command in the termin
 
     defaults write com.hivewallet.Hive LockScreenEnabled -bool NO
 
-We'll probably add a way to do this from inside the application soon. [(#331)](https://github.com/hivewallet/hive-osx/issues/331)
+We'll probably add a way to do this from inside the application soon [(#331)](https://github.com/hivewallet/hive-osx/issues/331).
+
+#### Can I create more than one address, or multiple wallets?
+
+Right now you can't. We're planning to switch to a BIP32 HD wallet soon [(#106)](https://github.com/hivewallet/hive-osx/issues/106), that will make it possible to generate new addresses for each transaction, and potentially also dividing the coins into subwallets.
+
+#### Can I use Hive to create a cold storage wallet?
+
+We don't have any plans to add such feature at the moment. Try [Electrum](https://electrum.org) or [Armory](https://bitcoinarmory.com/about/using-our-wallet) if you want to create a cold storage.
+
+#### Does Hive support altcoins, e.g. Dogecoin?
+
+We've had a few discussions about this, but we don't have any specific plans at the moment.
 
 ---
 
@@ -33,6 +45,10 @@ You set the password in the welcome wizard dialog that you go through at the beg
 #### How do I reset the password if I forgot it?
 
 **You can't.** It says clearly in the wizard: remember or write down this password, because if you lose it, you lose access to your money. None of your data is stored on any remote server controlled by us, the wallet is only stored on your computer in an encrypted form, so if there was any way to unlock the wallet without knowing the password, this means anyone with access to your computer could do that. The whole point of the password is to make sure that only the person who knows the password (i.e. you) can do anything with your Bitcoins - but this means you HAVE to know the password to access them.
+
+#### Do you have plans for some kind of two-factor authentication?
+
+Two-factor authentication in the traditional sense (SMS codes) doesn't make sense in a desktop wallet, since all your data is kept on your own computer, not somewhere on our server. That said, we'd love to add support for [Trezor](http://www.bitcointrezor.com) at some point in the future, which would have a similar effect for security, but we don't have any roadmap for this yet.
 
 ---
 
@@ -81,3 +97,5 @@ If you want to help us fix this, please send us the log files from `~/Library/Lo
 #### Why doesn't Hive let me send a transaction and tells me to wait until others are confirmed?
 
 See: [Sending Bitcoin from a pending transaction](https://github.com/hivewallet/hive-osx/wiki/Sending-Bitcoin-from-a-pending-transaction).
+
+---
