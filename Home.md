@@ -17,9 +17,3 @@
 ### For users
 
 [Sending Bitcoin from a pending transaction](https://github.com/hivewallet/hive-osx/wiki/Sending-Bitcoin-from-a-pending-transaction)
-
-### Other
-
-[People we need](https://github.com/hivewallet/hive-osx/wiki/People-we-need)
-
-[Press Kit](https://github.com/hivewallet/hive-osx/wiki/Press-Kit)
