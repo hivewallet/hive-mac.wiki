@@ -1,8 +1,4 @@
-### For app developers
-
-[How to build a Hive app](https://github.com/hivewallet/hive-osx/wiki/How-to-build-a-Hive-app)
-
-[API documentation](https://github.com/hivewallet/hive-osx/wiki/API)
+[General Wiki](https://github.com/hivewallet/discussions/wiki)
 
 ### For Hive developers
 
