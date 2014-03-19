@@ -1,15 +1,9 @@
-[General Wiki](https://github.com/hivewallet/discussions/wiki)
-
-### For Hive developers
+**[General Wiki](https://github.com/hivewallet/discussions/wiki)**
 
 [Coding style guidelines](https://github.com/hivewallet/hive-osx/wiki/Code-style-guidelines)
 
 [Release process](https://github.com/hivewallet/hive-osx/wiki/Release-process)
 
-### For translators
-
 [I18n (internationalization) guide](https://github.com/hivewallet/hive-osx/wiki/I18n-guide)
-
-### For users
 
 [Sending Bitcoin from a pending transaction](https://github.com/hivewallet/hive-osx/wiki/Sending-Bitcoin-from-a-pending-transaction)
