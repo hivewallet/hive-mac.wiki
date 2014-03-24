@@ -22,6 +22,15 @@ Probably not. Adding it to the App Store would make us too dependent on Apple, i
 
 The backend part (wallet management, network connections etc.) is handled by [bitcoinj](https://code.google.com/p/bitcoinj), which is a Java library. We've chosen it because it was (and probably still is) the most mature SPV implementation of a Bitcoin client. The UI is completely native though, written in ObjC using Apple's SDKs and frameworks.
 
+#### How can I completely uninstall Hive?
+
+1. Make sure you've moved any bitcoins you had in the wallet to another address :)
+2. Delete the `~/Library/Application Support/Hive` directory.
+3. Delete the `~/Library/Preferences/com.hivewallet.Hive.plist` file.
+4. Delete `Hive.app`.
+
+Note: there's currently no easy way to disconnect Hive from services to which you've logged in using apps, e.g. Coinbase or Bitstamp. As a workaround, you can delete or disable the relevant API keys in your Coinbase/Bitstamp user account settings.
+
 ---
 
 ### Using Hive
