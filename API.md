@@ -32,7 +32,7 @@ Example:
 ```js
 bitcoin.getUserInfo(function(info) { 
   alert('Hello, ' + info.firstName + ' ' + info.lastName + '!');
-}
+})
 ```
 
 ### Getting information about system settings
@@ -58,7 +58,7 @@ Example:
 ```js
 bitcoin.getSystemInfo(function(info) {
   $('#amount').val('0' + info.decimalSeparator + '005');
-}
+})
 ```
 
 ### Getting information about fiat currency exchange rates
@@ -82,7 +82,7 @@ Example:
 ```js
 bitcoin.addExchangeRateListener(function(currency, amount) {
   $('#rate').text('1 BTC = ' + amount + ' ' + currency);
-}
+})
 ```
 
 **Unsubscribing**:
