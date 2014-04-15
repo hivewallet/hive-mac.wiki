@@ -38,6 +38,14 @@ List of fields that can be included in the JSON:
 * **contact: string** *(required)* - your email address
 * **description: string** *(required)* - a very short description of what the app does - will be displayed on the list in the App Store app
 * **icon: string** *(required)* - name of the file storing the icon to be shown on the "Apps" screen
+* **category: string** *(required)* - a single category selected from the list below (this will be used to group apps in the App Store, uncategorized apps will be put in the "Other" group):
+  - `Exchanges` (apps interacting with exchanges like Bitstamp, Localbitcoins)
+  - `Wallets` (apps that allow users to use external wallets like Coinbase, Blockchain.info)
+  - `Shopping` (merchant integrations, stores accepting bitcoins)
+  - `Fun` (games, gambling)
+  - `Donations` (see also the `charity` field if you use this category)
+  - `Utilities` (e.g. statistics, charging mobile accounts with Bitcoin, and other tools that don't fit in any of the previous categories)
+  - `Other` (everything else)
 * **homepage: string** *(optional)* - currently unused, but if you set it we might use it later
 * **charity: boolean** *(optional)* - currently unused, but if you're creating an app that lets people donate Bitcoin to a charity, set this to `true`. This will tell us that we shouldn't deduct transaction fees from transactions made from this app in the future
 * **tor: string** *(optional)* - currently unused, but we plan to use this value in the future to determine if this app should use Tor connections. Available values are `"allow"`, `"require"` or `"disable"` (default is `"allow"`)
