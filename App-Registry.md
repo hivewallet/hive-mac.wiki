@@ -7,6 +7,7 @@ This acts as the registry for Hive apps. Apps registered here will be automatica
 - [BitStamp](https://github.com/hivewallet/hiveapp-bitstamptrader.git)
 - [Coinbase](https://github.com/hivewallet/hiveapp-coinbase.git)
 - [coinforest](https://github.com/hivewallet/hiveapp-coinforest.git)
+- [LocalBitcoins](https://github.com/hivewallet/hiveapp-localbitcoins.git)
 - [Minefield](https://github.com/hivewallet/hiveapp-minefield.git)
 - [Nourish the Children](https://github.com/hivewallet/hiveapp-nourishchildren.git)
 - [Pattern](https://github.com/hivewallet/hiveapp-patten.git)
