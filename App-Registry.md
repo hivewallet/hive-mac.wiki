@@ -12,7 +12,6 @@ This acts as the registry for Hive apps. Apps registered here will be automatica
 - [Nourish the Children](https://github.com/hivewallet/hiveapp-nourishchildren.git)
 - [Pattern](https://github.com/hivewallet/hiveapp-patten.git)
 - [Satoshi Rat](https://github.com/hivewallet/hiveapp-satoshirat.git)
-- [SatoshiDice](https://github.com/hivewallet/hiveapp-satoshidice.git)
 - [Sean's Outpost](https://github.com/hivewallet/hiveapp-seansoutpost.git)
 - [Support Hive](https://github.com/hivewallet/hiveapp-supporthive.git)
 
