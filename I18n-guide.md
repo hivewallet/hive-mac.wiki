@@ -4,33 +4,54 @@
 
 * in Xcode, select the Hive project in the file inspector (the item at the top)
 * in the "Info" tab, under "Localizations", click the "+" and select a language from the list
-* unselect the 4 Info.plist files at the end (they're plist files from libraries like BitcoinKit, we don't want to touch those)
+* unselect the Info.plist files at the end (they're plist files from libraries like BitcoinKit, we don't want to touch those)
 * confirm and commit
 
-### Adding a new XIB
 
-When adding a new XIB file, remember to:
+### Localizing a new XIB
 
-* mark it immediately as localized (in the right sidebar), so that it's added to the `en.lproj` directory
-* add or generate a .strings file for it and make sure it's also localized
+After you add a new XIB (and get it to a reasonably stable state), you should translate it. To do that:
 
-### Regenerating the original .strings files
+* mark it as localized (in the right sidebar), so that it's moved to the `en.lproj` directory
+* go through the list of languages slowly and check each checkbox one by one (*)
+* add an empty .strings file next to the .xib and follow the same process in order to localize it
+* run the `generate_strings.sh` script to fill the .strings files with entries extracted from the .xib
 
-This needs to be done every time we want translators to update the translated files, probably before every release.
+Remember to also add a new resource to Transifex (replace "Something" with the xib name, and keep `<lang>` literal as is):
 
-* run the `./generate_strings.sh` script
+```
+tx set --auto-local -r hive-osx.Something "Hive/Controllers/<lang>.lproj/Something.strings" -s en -t STRINGS --execute
+./push_strings.sh -s -t -r hive-osx.Something
+```
 
-### Updating the translated .strings files
+(*) This process is extremely annoying - if you know how to avoid it, or want to write a script to automate this, please do it.
 
-Well I haven't figured out that part yet... TODO: `man ibtool`, `/incremental`. The problem is that we need to somehow merge changes from the original (English) files with the existing translations.
+
+### Updating the .strings files
+
+If you add new strings to a .xib file, run the `./generate_strings.sh` script to update the relevant .strings files. Then, push them to Transifex with:
+
+    ./push_strings.sh -s -r hive-osx.Something
+
+If you *change* any existing English strings in a .xib, translators won't automatically know they have to update their versions too. If you want to force them to re-translate something, make sure the field's ID changes (e.g. by duplicating the field and deleting the original one).
+
 
 ### Updating the translated XIB files
 
-This needs to be done before the release, after translators send updated .strings files or even if they don't. Otherwise all UIs except English won't include any changes that were made recently and it will be a big mess.
+After you edit an English XIB - even if you don't change any strings - don't forget to run `./update_xibs.sh -f Something` to update the translated versions.
 
-This should be simple though:
 
-* run the `./update_xibs.sh` script
+### Pulling changes from Transifex
+
+To pull updated strings, run:
+
+   ./pull_strings
+
+Add `-l xx` to pull only a specific language, and `-a` if you want to pull new languages too. Also, sometimes the `tx` tool gets confused by modification dates (if the strings have been updated locally) and ignores remote changes, in this case you need to add `-f` to make it overwrite all local files.
+
+Check if everything looks right in the diff, if not, fix it and push the changes back.
+
+After that, don't forget to update the XIBs with `update_xibs.sh [-l xx] [-f Something]`.
 
 
 ## For translators
