@@ -45,7 +45,7 @@ After you edit an English XIB - even if you don't change any strings - don't for
 
 To pull updated strings, run:
 
-    ./pull_strings
+    ./pull_strings.sh
 
 Add `-l xx` to pull only a specific language, and `-a` if you want to pull new languages too. Also, sometimes the `tx` tool gets confused by modification dates (if the strings have been updated locally) and ignores remote changes, in this case you need to add `-f` to make it overwrite all local files.
 
