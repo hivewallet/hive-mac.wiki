@@ -35,6 +35,8 @@ bitcoin.getUserInfo(function(info) {
 })
 ```
 
+Note that on Hive Android currently users do not provide an email address and this field will therefore be missing there.
+
 ### Getting information about system settings
 
 ```js
@@ -75,7 +77,9 @@ Arguments:
   - currency: string - currency code, e.g. "USD"
   - exchangeRate: number - value of one Bitcoin in that currency
 
-Note: the callback might be called many times until you remove the listener, and it might not be called at all unless you also call `updateExchangeRate` (see below).
+Note: The callback might be called many times until you remove the listener, and it might not be called at all unless you also call `updateExchangeRate` (see below).
+
+Note: Hive Android currently fetches exchange rate data only once per Hive app startup and no continuous updates are provided. This limit should be lifted in the future. Let us know if this feature is important to you!
 
 Example:
 
@@ -222,6 +226,8 @@ bitcoin.makeRequest('https://www.bitstamp.net/api/ticker', {
 });
 ```
 
+Note: Setting headers is currently not supported for Hive Android. Please get in touch if this feature is important to you.
+
 ### Installing other Hive apps
 
 ```js
@@ -331,4 +337,12 @@ Current builds have a `WebKitDeveloperExtras` option set to true in the preferen
 
 ```
 defaults write com.grabhive.Hive WebKitDeveloperExtras TRUE
+```
+
+## Hive Android limitations
+
+Hive Android currently has the limitation, that the Hive API is only available for the first page loaded. If your app uses subpages, the API will not automatically be available there. While this limitation exists, you can use the following Javascript snippet as a workaround, to load the API even on subpages:
+
+```
+if (typeof(bitcoin) === 'undefined' && hive) window.eval(hive.init());
 ```
