@@ -54,6 +54,8 @@ Arguments:
       - availableCurrencies: array of strings - display currencies available to the users (with exchange rates, etc.)
       - preferredCurrency: string - user's preferred fiat currency, e.g. "USD"
       - preferredBitcoinFormat: string - user's preferred Bitcoin format (currently "BTC", "mBTC", or "µBTC")
+      - platform: string - either "osx" or "android" depending on whether the user is running Hive OSX or Hive Android
+      - testnet: boolean - true if Hive is running in testnet mode
 
 Example:
 
