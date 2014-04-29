@@ -346,5 +346,5 @@ defaults write com.grabhive.Hive WebKitDeveloperExtras TRUE
 Hive Android currently has the limitation, that the Hive API is only available for the first page loaded. If your app uses subpages, the API will not automatically be available there. While this limitation exists, you can use the following Javascript snippet as a workaround, to load the API even on subpages:
 
 ```
-if (typeof(bitcoin) === 'undefined' && hive) window.eval(hive.init());
+if (!window.bitcoin && window.hive) window.eval(hive.init());
 ```
