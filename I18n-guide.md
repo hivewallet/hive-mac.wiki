@@ -17,7 +17,7 @@ After you add a new XIB (and get it to a reasonably stable state), you should tr
 * add an empty .strings file next to the .xib and follow the same process in order to localize it
 * run the `generate_strings.sh` script to fill the .strings files with entries extracted from the .xib
 
-Remember to also add a new resource to Transifex (replace "Something" with the xib name, and keep `<lang>` literal as is):
+Remember to also add a new resource to [Transifex](https://www.transifex.com/projects/p/hive-osx/) (replace "Something" with the xib name, and keep `<lang>` literal as is):
 
 ```
 tx set --auto-local -r hive-osx.Something "Hive/Controllers/<lang>.lproj/Something.strings" -s en -t STRINGS --execute
@@ -29,7 +29,7 @@ tx set --auto-local -r hive-osx.Something "Hive/Controllers/<lang>.lproj/Somethi
 
 ### Updating the .strings files
 
-If you add new strings to a .xib file, run the `./generate_strings.sh` script to update the relevant .strings files. Then, push them to Transifex with:
+If you add new strings to a .xib file, run the `./generate_strings.sh` script to update the relevant .strings files. Then, push them to [Transifex](https://www.transifex.com/projects/p/hive-osx/) with:
 
     ./push_strings.sh -s -r hive-osx.Something
 
@@ -41,7 +41,7 @@ If you *change* any existing English strings in a .xib, translators won't automa
 After you edit an English XIB - even if you don't change any strings - don't forget to run `./update_xibs.sh -f Something` to update the translated versions.
 
 
-### Pulling changes from Transifex
+### Pulling changes from [Transifex](https://www.transifex.com/projects/p/hive-osx/)
 
 To pull updated strings, run:
 
@@ -58,7 +58,7 @@ After that, don't forget to update the XIBs with `update_xibs.sh [-l xx] [-f Som
 
 ### Updating translations on Transifex
 
-We use [Transifex](transifex.com/projects/p/hive-osx) service to manage our translations. It lets us easily see what's translated and what isn't, what the translation progress is for each language, and lets people submit translations to us easily without having to know how to use GitHub or git.
+We use [Transifex](https://www.transifex.com/projects/p/hive-osx/) service to manage our translations. It lets us easily see what's translated and what isn't, what the translation progress is for each language, and lets people submit translations to us easily without having to know how to use GitHub or git.
 
 To start translating, first you need an account there. Click "create free account" and complete the registration form. Then choose a language you want to help us with and request to be added to the language team. This should be approved automatically. Then, once you're on the language page (e.g. [German](https://www.transifex.com/projects/p/hive-osx/language/de)), scroll through the list to see which files are translated and which aren't. Pick one that isn't translated 100%, select it and click "Translate now". You will be brought to the main translation interface.
 
