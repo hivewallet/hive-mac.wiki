@@ -9,6 +9,7 @@ This acts as the registry for Hive apps. Apps registered here will be automatica
 - [coinforest](https://github.com/hivewallet/hiveapp-coinforest.git)
 - [LocalBitcoins](https://github.com/hivewallet/hiveapp-localbitcoins.git)
 - [Minefield](https://github.com/hivewallet/hiveapp-minefield.git)
+- [Mobile Recharge](https://github.com/umbrellab/mobile-recharge.hiveapp.git)
 - [Nourish the Children](https://github.com/hivewallet/hiveapp-nourishchildren.git)
 - [Pattern](https://github.com/hivewallet/hiveapp-patten.git)
 - [Satoshi Rat](https://github.com/hivewallet/hiveapp-satoshirat.git)
