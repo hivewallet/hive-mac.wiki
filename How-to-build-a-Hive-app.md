@@ -98,15 +98,15 @@ We have [a central app registry ](https://github.com/hivewallet/hive-osx/wiki/Ap
 
 ### Development tips
 
-Some things that might be useful during app development:
+It is possible to try out your app using nothing but a browser, if you include the [mock api](https://github.com/hivewallet/hiveapp-api-mock) in your app. When it comes to properly testing your app inside the actual Hive app, development is currently easier with Hive OSX, as it offers more debugging possibilities. But it's also possible to load your app for testing into Hive Android. See below for some tips regarding the different platforms.
 
-#### JS console / inspector
+#### Hive OSX: JS console / inspector
 
 Current builds have a WebKitDeveloperExtras option set to true in the preferences (this is set in HIAppDelegate). This means that you can right click inside any app, choose "Inspect" and you get access to the standard WebKit developer console, where you can play with the API, check error messages etc. If the default setting is changed in the future, you can always override it with:
 
 `defaults write com.grabhive.Hive WebKitDeveloperExtras TRUE`
 
-#### Working on unpacked app files
+#### Hive OSX: Working on unpacked app files
 
 It would be pretty inconvenient to rebuild the .hiveapp archive after every change - fortunately, you don't have to do that. App bundles are installed in Hive's Applications folder - `~/Library/Application Support/Hive/Applications` for the main network, `~/Library/Application Support/HiveTest/Applications` for testnet. If an app bundle is replaced with a directory with extracted contents, the app will work exactly the same as if it was compressed. That way you can edit the app files, reload them inside Hive and see the new code in action immediately.
 
@@ -116,6 +116,14 @@ Another option is to have the application files in a separate directory outside 
 
 **Important: The name of the bundle file / directory / symlink needs to be the same as the id field in the manifest.**
 
-#### Hive version
+#### Hive OSX: Hive version
 
 If you need to check Hive version for some reason, the user agent string will include "Hive/hive_version_number" at the end, e.g. "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_8_5) AppleWebKit/536.30.1 (KHTML, like Gecko) Hive/0.9".
+
+#### Hive Android: Install local app
+
+Note: The following two paragraphs reference features that are not yet available in production (as of 2014-05-22). This note will be removed, once these features are available.
+
+The app store contains a hidden debug mode which allows you to switch from the default registry of Hive apps to a local registry for the purpose of installing a test version of your app. To reveal this mode, open the app store and click on the Hive logo in the upper left corner three times. Make sure you pause between clicks, to allow the website to register them. After the third click a text box titled "Alternative app registry" should reveal itself.
+
+You can use the [Hive Toolbelt](https://github.com/hivewallet/toolbelt) to run a local registry which serves the app you are developing. After starting a registry and assuming a local IP of 192.168.0.1, you can browse to http://192.168.0.1:8888/index.json to check, that your app is listed properly. Then provide http://192.168.0.1:8888/ as a registry to the app store (make sure the trailing slash is included).
