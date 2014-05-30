@@ -60,7 +60,9 @@ After that, don't forget to update the XIBs with `update_xibs.sh [-l xx] [-f Som
 
 We use [Transifex](https://www.transifex.com/projects/p/hive-osx/) service to manage our translations. It lets us easily see what's translated and what isn't, what the translation progress is for each language, and lets people submit translations to us easily without having to know how to use GitHub or git.
 
-To start translating, first you need an account there. Click "create free account" and complete the registration form. Then choose a language you want to help us with and request to be added to the language team. This should be approved automatically. Then, once you're on the language page (e.g. [German](https://www.transifex.com/projects/p/hive-osx/language/de)), scroll through the list to see which files are translated and which aren't. Pick one that isn't translated 100%, select it and click "Translate now". You will be brought to the main translation interface.
+To start translating, first you need an account there. Click "create free account" and complete the registration form. Then choose a language you want to help us with and request to be added to a language team. For existing languages this should be approved automatically, for new ones you'll need to wait for our confirmation (note: please select the most general language name if possible, e.g. "French" instead of "French (France)").
+
+Then, once you're on the language page (e.g. [German](https://www.transifex.com/projects/p/hive-osx/language/de)), scroll through the list to see which files are translated and which aren't. Pick one that isn't translated 100%, select it and click "Translate now". You will be brought to the main translation interface.
 
 Once you're there, you will see a list of all entries from that file (English original + translated version). The translated ones have a checkmark √ on the left. You can look through the list to find the untranslated ones, or better, click the "untranslated" tab in the top right to show only the untranslated entries and hide the rest.
 
