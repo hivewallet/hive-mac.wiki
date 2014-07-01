@@ -1,22 +1,22 @@
 ### Installation and setup
 
-#### I've downloaded Hive but I can't open it, it says it's from an unidentified developer, what do I do?
-
-We'll add an Apple certificate in the next version, it just took much longer than we expected. For now, you have to open Hive by right-clicking the icon and choosing "Open" from the menu (you only have to do this once).
-
 #### I don't have a Mac, are there versions of Hive for other platforms (Windows, Linux)?
 
 We'd love to make one, but we'd have to find a good developer that would want to work with us on the port. If you have the necessary skills and you're interested in joining us, let us know.
 
-#### What about iOS?
+We're also planning to make browser extensions with Hive Web (see below).
 
-We'd love to make an iPhone version too, but seeing how [Apple rejects all Bitcoin wallets](http://www.wired.com/wiredenterprise/2014/02/watch-working-iphones) from the App Store, this doesn't seem to make sense at the moment. We're still hoping they will change their opinion about this in the future.
+#### What about iOS, Android, Windows Phone?
 
-However, we've started working on an Android app, which should be available sometime in spring.
+For mobile users, we've built [Hive Web](https://hivewallet.com). It's an HTML5 wallet that runs in your browser (note: it's not a web wallet like Coinbase - the keys are only kept locally in your browser). It should run on most modern browsers, though we've only released it recently and we didn't have time to test it everywhere yet.
+
+We aren't planning a native iOS app at the moment, however we will release an installable version of Hive Web on the App Store soon.
+
+A [native Android app](https://play.google.com/store/apps/details?id=com.hivewallet.androidclient.wallet) is also available on Google Play Store.
 
 #### Will I be able to download Hive from Mac App Store?
 
-Probably not. Adding it to the App Store would make us too dependent on Apple, if we managed to get there at all (see previous question).
+[We're thinking about it](https://github.com/hivewallet/hive-osx/issues/403).
 
 #### Why do I need to install Java?
 
@@ -40,14 +40,6 @@ Note: there's currently no easy way to disconnect Hive from services to which yo
 Hive is an SPV client, so it only downloads block headers - like e.g. Multibit or Electrum. This should take between a few minutes and half an hour depending in your connection and machine.
 
 If you're worried that something's wrong with the sync, open the Tools > Debugging Tools dialog, and at the bottom of it there's a progress bar that shows the sync progress.
-
-#### I don't want the lock screen to appear all the time, can I disable it?
-
-There is a hidden option you can set to do that - run this command in the terminal:
-
-    defaults write com.hivewallet.Hive LockScreenEnabled -bool NO
-
-We'll probably add a way to do this from inside the application soon [(#331)](https://github.com/hivewallet/hive-osx/issues/331).
 
 #### Can I create more than one address, or multiple wallets?
 
