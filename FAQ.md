@@ -49,6 +49,11 @@ Right now you can't. We're planning to switch to a BIP32 HD wallet soon [(#106)]
 
 The change goes back to the same address. Once we switch to an HD wallet, we'll be able to generate new addresses for the change.
 
+
+#### Where can I adjust the amount for the transaction fee?
+
+Right now you you cannot be able to do so but we are planning to have that soon. We are currently setting .0001 BTC for every transaction - that's just a very small amount!
+
 #### Can I export the wallet to another wallet app, or import a wallet from another app?
 
 At the moment it's not possible.
@@ -63,7 +68,8 @@ We don't have any plans to add such feature at the moment. Try [Electrum](https:
 
 #### Does Hive support altcoins, e.g. Dogecoin?
 
-We've had a few discussions about this, but we don't have any specific plans.
+Our Hive web currently support Litecoin. We are currently making ways to support other tokens in our wallet but it's not definite when we will be implementing this for our mac OS X wallet.
+
 
 ---
 
@@ -141,8 +147,23 @@ This is a workaround for a problem that happens sometimes, Hive just needs to re
 
 If you want to help us fix this, please send us the log files from `~/Library/Logs/Hive` to macsupport@hivewallet.com.
 
+#### My transaction confirmation is taking longer than expected. What should I do?
+
+Make sure you have a reliable connection when making a transaction. Try restarting your Hive app and wait for 10-20 minutes. It should confirm the transaction after the standard confirmation time. 
+
 #### Why doesn't Hive let me send a transaction and tells me to wait until others are confirmed?
 
 See: [Sending Bitcoin from a pending transaction](https://github.com/hivewallet/hive-osx/wiki/Sending-Bitcoin-from-a-pending-transaction).
+
+#### A certain app isn't working. Is there a problem?
+
+Try checking from the app store if that certain app you have needs to be updated. Check also if you have a reliable connection. If not, please let us know and we can do something about it.
+
+#### Where can I exactly find my log files for Hive?
+
+Open Finder > select "Go", hold Alt and click "Library".
+Open Logs Directory > Hive.
+There should be some files there named Hive 2014-xxxxxx.log.
+Please send us that log file and we will look into it to resolve the issue. Thank you!
 
 ---
