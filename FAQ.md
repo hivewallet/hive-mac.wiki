@@ -26,6 +26,8 @@ You probably need to install Java first. You should be getting an error message 
 
 The backend part (wallet management, network connections etc.) is handled by [bitcoinj](https://code.google.com/p/bitcoinj), which is a Java library. We've chosen it because it was (and probably still is) the most mature SPV implementation of a Bitcoin client. The UI is completely native though, written in ObjC using Apple's SDKs and frameworks.
 
+We're planning to bundle a [lightweight Java library](https://github.com/hivewallet/BitcoinKit/issues/3) inside Hive to make this easier, but we don't know when this will be ready.
+
 #### How can I completely uninstall Hive?
 
 1. Make sure you've moved any bitcoins you had in the wallet to another address :)
