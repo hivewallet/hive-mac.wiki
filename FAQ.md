@@ -136,7 +136,7 @@ Right now this it's not possible to do this from the UI. If you're determined, y
 
 ---
 
-###Apps
+### Apps
 
 If you're experiencing any issues with our third-party apps, please contact their support mail. Here's the list:
 
@@ -145,11 +145,9 @@ If you're experiencing any issues with our third-party apps, please contact thei
 - Mobile Recharge: support@piiko.com
 - SatoshiRat: https://bitcointalk.org/index.php?topic=283054.100
 
+---
+
 ### Common problems and known issues
-
-#### I can't update from 1.0 or beta version, I get an error when checking for updates.
-
-Sorry, we have a problem with the old domain grabhive.com that broke the updates feed... Please download the latest version from [hivewallet.com](https://hivewallet.com), after that new updates should work fine.
 
 #### What does it mean when there's a "Network connection error" banner?
 
