@@ -58,7 +58,7 @@ The change goes back to the same address. Once we switch to an HD wallet, we'll 
 
 #### Where can I adjust the amount for the transaction fee?
 
-Right now you you cannot be able to do so but we are planning to have that soon. We are currently setting .0001 BTC for every transaction - that's just a very small amount!
+Right now you can't, but [it might be possible in the future](https://github.com/hivewallet/hive-osx/issues/148). We are currently using the minimum required transaction fee of 0.0001 BTC for every transaction - that's a very small amount!
 
 #### Can I export the wallet to another wallet app, or import a wallet from another app?
 
@@ -74,8 +74,7 @@ We don't have any plans to add such feature at the moment. Try [Electrum](https:
 
 #### Does Hive support altcoins, e.g. Dogecoin?
 
-Our Hive web currently support Litecoin. We are currently making ways to support other tokens in our wallet but it's not definite when we will be implementing this for our mac OS X wallet.
-
+We aren't planning to support any other cryptocurrencies in the OS X wallet. However, Hive Web is build to support any number of them - it currently supports Litecoin, and more are coming soon.
 
 ---
 
