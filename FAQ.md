@@ -138,12 +138,12 @@ Right now this it's not possible to do this from the UI. If you're determined, y
 
 ###Apps
 
-If you have been experiencing issues with our third-party apps, please contact their support mail. Here are the list per app:
+If you're experiencing any issues with our third-party apps, please contact their support mail. Here's the list:
 
-Betcoin ( Circle, Dice, Prize) : https://www.betcoin.tm/support
-Feed the Children : https://bitcointalk.org/index.php?topic=300631.120
-Mobile Recharge : support@piiko.com
-SatoshiRat : https://bitcointalk.org/index.php?topic=283054.100
+- Betcoin (Circle, Dice, Prize): https://www.betcoin.tm/support
+- Feed the Children: https://bitcointalk.org/index.php?topic=300631.120
+- Mobile Recharge: support@piiko.com
+- SatoshiRat: https://bitcointalk.org/index.php?topic=283054.100
 
 ### Common problems and known issues
 
