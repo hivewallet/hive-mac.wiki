@@ -18,6 +18,10 @@ A [native Android app](https://play.google.com/store/apps/details?id=com.hivewal
 
 [We're thinking about it](https://github.com/hivewallet/hive-osx/issues/403).
 
+#### I've downloaded Hive, but it doesn't open. The icon just appears in the dock and disappears immediately.
+
+You probably need to install Java first. You should be getting an error message telling you about that, but for some reason it sometimes doesn't appear at all. Try to install Java from here: http://support.apple.com/kb/DL1572
+
 #### Why do I need to install Java?
 
 The backend part (wallet management, network connections etc.) is handled by [bitcoinj](https://code.google.com/p/bitcoinj), which is a Java library. We've chosen it because it was (and probably still is) the most mature SPV implementation of a Bitcoin client. The UI is completely native though, written in ObjC using Apple's SDKs and frameworks.
