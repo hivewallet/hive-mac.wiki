@@ -2,9 +2,9 @@
 
 #### I don't have a Mac, are there versions of Hive for other platforms (Windows, Linux)?
 
-We'd love to make one, but we'd have to find a good developer that would want to work with us on the port. If you have the necessary skills and you're interested in joining us, let us know.
+Hive is a fully native Mac application, written in ObjC using Apple's frameworks, so writing a version for a different platform would mean basically writing a whole new app from scratch, sharing only the same name. We don't have any plans to do that.
 
-We're also planning to make browser extensions with Hive Web (see below).
+However, we're planning to make browser extensions based on Hive Web (see below), which should run on all major platforms.
 
 #### What about iOS, Android, Windows Phone?
 
