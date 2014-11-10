@@ -1,4 +1,4 @@
-=== Warning: Hive app store is deprecated and will be removed soon. ===
+## === Warning: Hive app store is deprecated and will be removed soon. ===
 
 Hive apps are static HTML, CSS and JavaScript running in an embedded browser inside the Hive window. You can use most features you'd expect from a standard modern web browser.
 
