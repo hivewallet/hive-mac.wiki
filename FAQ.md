@@ -4,23 +4,21 @@
 
 Hive is a fully native Mac application, written in ObjC using Apple's frameworks, so writing a version for a different platform would mean basically writing a whole new app from scratch, sharing only the same name. We don't have any plans to do that.
 
-However, we're planning to make browser extensions based on Hive Web (see below), which should run on all major platforms.
-
 #### What about iOS, Android, Windows Phone?
 
 For mobile users, we've built [Hive Web](https://hivewallet.com). It's an HTML5 wallet that runs in your browser (note: it's not a web wallet like Coinbase - the keys are only kept locally in your browser). It should run on most modern browsers, though we've only released it recently and we didn't have time to test it everywhere yet.
 
-We aren't planning a native iOS app at the moment, however we will release an installable version of Hive Web on the App Store soon.
+Hive Web is also available as an [iOS app on the App Store](https://itunes.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=906990301&mt=8) and an [Android app on Google Play store](https://play.google.com/store/apps/details?id=com.hivewallet.hive.cordova).
 
-A [native Android app](https://play.google.com/store/apps/details?id=com.hivewallet.androidclient.wallet) is also available on Google Play Store.
+There's also an [older version of Hive for Android](https://play.google.com/store/apps/details?id=com.hivewallet.androidclient.wallet) which was a fully native app based on the Schildbach wallet; however, we don't recommend using it anymore since it won't be maintained.
 
 #### Will I be able to download Hive from Mac App Store?
 
-[We're thinking about it](https://github.com/hivewallet/hive-osx/issues/403).
+It's possible, but [it would require a lot of work](https://github.com/hivewallet/hive-osx/issues/403).
 
 #### I've downloaded Hive, but it doesn't open. The icon just appears in the dock and disappears immediately.
 
-You probably need to install Java first. You should be getting an error message telling you about that, but for some reason it sometimes doesn't appear at all. Try to install Java from here: http://support.apple.com/kb/DL1572
+You probably need to install Java first. You should be getting an error message telling you about that, but for some reason it sometimes doesn't appear. Try to install Java from here: http://support.apple.com/kb/DL1572
 
 #### Why do I need to install Java?
 
@@ -31,11 +29,12 @@ We're planning to bundle a [lightweight Java version](https://github.com/hivewal
 #### How can I completely uninstall Hive?
 
 1. Make sure you've moved any bitcoins you had in the wallet to another address :)
-2. Delete the `~/Library/Application Support/Hive` directory.
-3. Delete the `~/Library/Preferences/com.hivewallet.Hive.plist` file.
-4. Delete `Hive.app`.
-
-Note: there's currently no easy way to disconnect Hive from services to which you've logged in using apps, e.g. Coinbase or Bitstamp. As a workaround, you can delete or disable the relevant API keys in your Coinbase/Bitstamp user account settings.
+2. If you've used any apps from the "Applications", especially ones accessing remote services like Bitstamp or Coinbase, then:
+  - open Tools > Debugging Tools and run the "Clear application data" action
+  - log in to your accounts on those services and revoke access to them for Hive
+3. Delete the `~/Library/Application Support/Hive` directory.
+4. Delete the `~/Library/Preferences/com.hivewallet.Hive.plist` file.
+5. Delete `Hive.app`.
 
 ---
 
