@@ -1,6 +1,6 @@
 ## API Specification
 
-<h2 style="color:red;">Warning: Hive app store is deprecated and will be removed soon.</h2>
+## === Warning: Hive app store is deprecated and will be removed soon. ===
 
 ### General rules
 
