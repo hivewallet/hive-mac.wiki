@@ -62,11 +62,11 @@ You can't, the fee is calculated automatically by bitcoinj and can't be changed.
 
 There is no import feature at the moment. As for exporting the wallet, you should be able to open the Hive wallet file in other bitcoinj-based wallets like Multibit (look for a `bitcoinkit.wallet` file inside Hive's Application Support folder). **Warning**: opening the wallet file in Multibit makes it unreadable for Hive, so make a copy of it first and open the copy in Multibit.
 
-You can also [export the private key to a file](#how-can-i-export-the-private-key-from-the-wallet)
+You can also [export the private key to a file](#how-can-i-export-the-private-key-from-the-wallet).
 
 #### Can I use the same Hive wallet on multiple computers?
 
-It's theoretically possible but it's not something we officially support. You could achieve this by manually copying the Hive data folder to another computer (though things like your contact list won't be synced).
+It's theoretically possible but it's not something we officially support. You could achieve this by manually copying the Hive data folder to another computer (though things like your contact list and transaction metadata won't be synced).
 
 #### Can I use Hive to create a cold storage wallet?
 
