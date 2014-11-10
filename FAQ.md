@@ -29,7 +29,7 @@ We're planning to bundle a [lightweight Java version](https://github.com/hivewal
 #### How can I completely uninstall Hive?
 
 1. Make sure you've moved any bitcoins you had in the wallet to another address :)
-2. If you've used any apps from the "Applications", especially ones accessing remote services like Bitstamp or Coinbase, then:
+2. If you've used any apps from the "Applications" page, especially ones accessing remote services like Bitstamp or Coinbase, then:
   - open Tools > Debugging Tools and run the "Clear application data" action
   - log in to your accounts on those services and revoke access to them for Hive
 3. Delete the `~/Library/Application Support/Hive` directory.
