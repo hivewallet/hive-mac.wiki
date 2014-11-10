@@ -1,5 +1,7 @@
 ## API Specification
 
+<h2 style="color:red;">Warning: Hive app store is deprecated and will be removed soon.</h2>
+
 ### General rules
 
 * all API calls are currently made through a single top level object named `bitcoin`
