@@ -74,7 +74,7 @@ We don't have any plans to add such feature at the moment. Try [Electrum](https:
 
 #### Does Hive support altcoins, e.g. Dogecoin?
 
-We aren't planning to support any other cryptocurrencies in the OS X wallet. However, Hive Web is build to support any number of them - it currently supports Litecoin, and more are coming soon.
+We aren't planning to support any other cryptocurrencies in the OS X wallet. However, [Hive Web](#what-about-ios-android-windows-phone) is build to support any number of them - it currently supports Litecoin, and more are coming soon.
 
 ---
 
