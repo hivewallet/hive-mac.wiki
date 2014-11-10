@@ -132,7 +132,7 @@ It's not possible to do that from the UI yet. You'll need to create a `Hive` fol
 
 #### How can I export the private key from the wallet?
 
-Right now this it's not possible to do this from the UI. If you're determined, you might be able to do that using Mike Hearn's [Bitcoinj wallet tool](https://code.google.com/p/bitcoinj/source/browse/tools/wallet-tool). You should also be able to import Hive's wallet file into Multibit (since they both use bitcoinj behind the scenes, so the file format is the same) and export the key from there. **Warning: opening a wallet in Multibit makes it unreadable for Hive, so make a copy of the wallet file first and then open that copy in Multibit.**
+Since version 1.4.1, you can do that by accessing Wallet > Export Private Key… from the top menu.
 
 ---
 
