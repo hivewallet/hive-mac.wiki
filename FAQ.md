@@ -173,11 +173,6 @@ Try checking from the app store if that certain app you have needs to be updated
 
 #### Where can I exactly find my log files for Hive?
 
-In the latest version of Hive, you can go to Tools > Debugging Info and click the "Open log directory" button at the bottom.
-
-Otherwise:
-- Open Finder > select "Go", hold Alt and click "Library".
-- Open "Logs" directory and then "Hive".
-- There should be some files there named e.g. `Hive 2014-xxxxxx.log`. If you're having some kind of problem, send us those.
+If you have a reasonably new version of Hive, you can go to Tools > Debugging Info and click the "Open log directory" button at the bottom. The files are located in `~/Library/Logs/Hive`. (If you're having some kind of problem, send us those, or at least the latest one.)
 
 ---
