@@ -22,7 +22,7 @@ You probably need to install Java first. You should be getting an error message 
 
 #### Why do I need to install Java?
 
-The backend part (wallet management, network connections etc.) is handled by [bitcoinj](https://code.google.com/p/bitcoinj), which is a Java library. We've chosen it because it was (and probably still is) the most mature SPV implementation of a Bitcoin client. The UI is completely native though, written in ObjC using Apple's SDKs and frameworks.
+The backend part (wallet management, network connections etc.) is handled by [bitcoinj](http://bitcoinj.github.io), which is a Java library. We've chosen it because it was (and probably still is) the most mature SPV implementation of a Bitcoin client. The UI is completely native though, written in ObjC using Apple's SDKs and frameworks.
 
 We're planning to bundle a [lightweight Java version](https://github.com/hivewallet/BitcoinKit/issues/3) inside Hive to make this easier, but we don't know when this will be ready.
 
@@ -96,7 +96,7 @@ Two-factor authentication in the traditional sense (SMS codes) doesn't make sens
 
 The only thing that's actually encrypted in the wallet file is the private key. It's encrypted with a symmetric AES key generated on the fly from the password you enter using Scrypt algorithm. When you enter the password later, Hive generates the AES key again and decrypts the private key temporarily in memory.
 
-All the wallet management code, including encryption/decryption algorithms, is provided by [bitcoinj](https://code.google.com/p/bitcoinj), a popular Java Bitcoin library written by Mike Hearn and used in multiple wallet apps.
+All the wallet management code, including encryption/decryption algorithms, is provided by [bitcoinj](http://bitcoinj.github.io), a popular Java Bitcoin library written by Mike Hearn and used in multiple wallet apps.
 
 #### How safe it is?
 
