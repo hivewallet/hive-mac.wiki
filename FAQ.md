@@ -54,14 +54,15 @@ Right now you can't. We're planning to switch to a BIP32 HD wallet soon [(#106)]
 
 The change goes back to the same address. Once we switch to an HD wallet, we'll be able to generate new addresses for the change.
 
-
 #### Where can I adjust the amount for the transaction fee?
 
-Right now you can't, but [it might be possible in the future](https://github.com/hivewallet/hive-osx/issues/148). We are currently using the minimum required transaction fee of 0.0001 BTC for every transaction - that's a very small amount!
+You can't, the fee is calculated automatically by bitcoinj and can't be changed. Currently it's 100 bits for most transactions.
 
 #### Can I export the wallet to another wallet app, or import a wallet from another app?
 
-At the moment it's not possible.
+There is no import feature at the moment. As for exporting the wallet, you should be able to open the Hive wallet file in other bitcoinj-based wallets like Multibit (look for a `bitcoinkit.wallet` file inside Hive's Application Support folder). **Warning**: opening the wallet file in Multibit makes it unreadable for Hive, so make a copy of it first and open the copy in Multibit.
+
+You can also [export the private key to a file](#how-can-i-export-the-private-key-from-the-wallet)
 
 #### Can I use the same Hive wallet on multiple computers?
 
