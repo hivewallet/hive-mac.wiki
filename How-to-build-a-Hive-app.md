@@ -1,3 +1,5 @@
+=== Warning: Hive app store is deprecated and will be removed soon. ===
+
 Hive apps are static HTML, CSS and JavaScript running in an embedded browser inside the Hive window. You can use most features you'd expect from a standard modern web browser.
 
 We recommend using the [Hive Toolbelt](https://github.com/hivewallet/toolbelt) for getting started quickly with everything you need to build Hive apps. 
