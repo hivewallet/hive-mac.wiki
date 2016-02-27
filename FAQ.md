@@ -147,6 +147,20 @@ If Hive still doesn't show the transaction, restart Hive, wait a bit and see if 
 
 If restarting didn't help either, then Hive might have missed the transaction because of some kind of bug. Open the Debugging Tools window (Tools > Debugging Tools) and run "Rebuild all wallet data" at the bottom - this will resynchronize the wallet with the Bitcoin network (it might take 10-20 minutes). During that time your displayed balance will change, but when it finishes (watch the progress bar at the bottom) everything should be back to normal and the missing transaction should appear on the list.
 
+#### I've sent a transaction, but it's stuck as pending and doesn't get confirmed.
+
+First, check the status of the transaction on [blockchain.info](http://blockchain.info) (there's a link in the popup that appears when you click the transaction on the list).
+
+1) If the transaction is shown as pending there, it just means you have to wait patiently. There might be a longer transaction queue at the moment and all transactions might be taking more to confirm. Transactions are normally confirmed in less than 10 minutes, but it might take as long as a few hours if the Bitcoin network is overloaded.
+
+2) If the transaction is shown as confirmed but Hive shows it as pending, then either Hive didn't receive a notification about that yet, or it just got lost somewhere. Wait a few minutes or try restarting Hive, and see if that helps.
+
+If it's still not confirmed after a restart, then follow the steps described above in "[A transaction was sent to my wallet, but it didn't appear](https://github.com/hivewallet/hive-mac/wiki/FAQ#a-transaction-was-sent-to-my-wallet-but-it-didnt-appear-on-the-list-in-hive)" to resynchronize the wallet.
+
+3) If the transaction that you sent does not appear on blockchain.info at all, then it means Hive has failed to send it. Again, restart Hive and it should try resending it - check if it appears on blockchain.info now.
+
+If it doesn't appear on blockchain.info after a while, then as above - follow the instructions in "[A transaction was sent to my wallet, but it didn't appear](https://github.com/hivewallet/hive-mac/wiki/FAQ#a-transaction-was-sent-to-my-wallet-but-it-didnt-appear-on-the-list-in-hive)" to resynchronize the wallet. This will probably cancel the transaction completely and free up your funds so you can send them again.
+
 #### Where can I find Hive's log files?
 
 If you have a reasonably new version of Hive, you can go to Tools > Debugging Info and click the "Open log directory" button at the bottom. The files are located in `~/Library/Logs/Hive`.
