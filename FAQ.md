@@ -139,6 +139,14 @@ Make sure you have a reliable connection when making a transaction. Try restarti
 
 See: [Sending Bitcoin from a pending transaction](https://github.com/hivewallet/hive-osx/wiki/Sending-Bitcoin-from-a-pending-transaction).
 
+#### A transaction was sent to my wallet, but it didn't appear on the list in Hive.
+
+Incoming transactions should normally appear almost immediately as pending on the list, but sometimes there might be a delay. First, wait for the transaction to be confirmed (check its status on <blockchain.info>).
+
+If Hive still doesn't show the transaction, restart Hive, wait a bit and see if that changes anything. Make sure you don't see a "network connection error" message.
+
+If restarting didn't help either, then Hive might have missed the transaction because of some kind of bug. Open the Debugging Tools window (Tools > Debugging Tools) and run "Rebuild all wallet data" at the bottom - this will resynchronize the wallet with the Bitcoin network (it might take 10-20 minutes). During that time your displayed balance will change, but when it finishes (watch the progress bar at the bottom) everything should be back to normal and the missing transaction should appear on the list.
+
 #### Where can I find Hive's log files?
 
 If you have a reasonably new version of Hive, you can go to Tools > Debugging Info and click the "Open log directory" button at the bottom. The files are located in `~/Library/Logs/Hive`.
