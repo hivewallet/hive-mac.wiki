@@ -141,7 +141,7 @@ See: [Sending Bitcoin from a pending transaction](https://github.com/hivewallet/
 
 #### A transaction was sent to my wallet, but it didn't appear on the list in Hive.
 
-Incoming transactions should normally appear almost immediately as pending on the list, but sometimes there might be a delay. First, wait for the transaction to be confirmed (check its status on <blockchain.info>).
+Incoming transactions should normally appear almost immediately as pending on the list, but sometimes there might be a delay. First, wait for the transaction to be confirmed (check its status on [blockchain.info](http://blockchain.info)).
 
 If Hive still doesn't show the transaction, restart Hive, wait a bit and see if that changes anything. Make sure you don't see a "network connection error" message.
 
