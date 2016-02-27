@@ -8,7 +8,7 @@ The app still works in the current state, because it doesn't rely on any server-
 
 #### I've downloaded Hive, but it doesn't open. The icon just appears in the dock and disappears immediately.
 
-You probably need to install Java first. You should be getting an error message telling you about that, but for some reason it sometimes doesn't appear. Try to install Java from here: http://support.apple.com/kb/DL1572
+You probably need to install Java first. You should be getting an error message telling you about that, but for some reason it sometimes doesn't appear. Try installing Java from here: http://support.apple.com/kb/DL1572
 
 #### Why do I need to install Java?
 
