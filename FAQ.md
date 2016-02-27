@@ -111,7 +111,7 @@ The Hive data folder is kept in `~/Library/Application Support/Hive`, and it's b
 
 #### How can I restore the backup on a new computer?
 
-It's not possible to do that from the UI yet. You'll need to create a `Hive` folder manually in `~/Library/Application Support` and copy the files from the backup into that folder. Then start Hive, and it should detect the existing wallet and send you straight to the main window without going through the welcome wizard (note: you'll have to wait a bit for it to resynchronize with the Bitcoin network again).
+It's not possible to do that from the UI. You'll need to create a `Hive` folder manually in `~/Library/Application Support` and copy the files from the backup into that folder. Then start Hive, and it should detect the existing wallet and send you straight to the main window without going through the welcome wizard (note: you'll have to wait a bit for it to resynchronize with the Bitcoin network again).
 
 #### How can I export the private key from the wallet?
 
@@ -129,8 +129,6 @@ It means Hive is unable to connect to the Bitcoin network for some reason. Check
 
 This is a workaround for a problem that happens sometimes, Hive just needs to resynchronize with the Bitcoin network. This should take several minutes (up to half an hour), and when it's done everything should be back to normal. To avoid further problems, try not to send any transactions until it's finished (you can track the progress by checking the progress bar in the Tools > Debugging Tools dialog).
 
-If you want to help us fix this, please send us the log files from `~/Library/Logs/Hive` to macsupport@hivewallet.com.
-
 #### My transaction confirmation is taking longer than expected. What should I do?
 
 Make sure you have a reliable connection when making a transaction. Try restarting your Hive app and wait for 10-20 minutes. It should confirm the transaction after the standard confirmation time. 
@@ -141,6 +139,6 @@ See: [Sending Bitcoin from a pending transaction](https://github.com/hivewallet/
 
 #### Where can I find Hive's log files?
 
-If you have a reasonably new version of Hive, you can go to Tools > Debugging Info and click the "Open log directory" button at the bottom. The files are located in `~/Library/Logs/Hive`. (If you're having some kind of problem, send us those, or at least the latest one.)
+If you have a reasonably new version of Hive, you can go to Tools > Debugging Info and click the "Open log directory" button at the bottom. The files are located in `~/Library/Logs/Hive`.
 
 ---
