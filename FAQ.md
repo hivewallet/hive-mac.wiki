@@ -4,6 +4,8 @@ Hive development has stopped and it's not being maintained anymore. There are no
 
 The app still works in the current state, because it doesn't rely on any server-side components managed by Hive, but it might stop working after a breaking change in the Bitcoin protocol, and it will almost certainly stop working on the next version of OS X which drops support for old Java. It's recommended that you migrate your funds to a different wallet.
 
+---
+
 ### Installation and setup
 
 #### I've downloaded Hive, but it doesn't open. The icon just appears in the dock and disappears immediately.
