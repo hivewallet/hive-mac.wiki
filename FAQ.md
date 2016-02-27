@@ -161,6 +161,10 @@ If it's still not confirmed after a restart, then follow the steps described abo
 
 If it doesn't appear on blockchain.info after a while, then as above - follow the instructions in "[A transaction was sent to my wallet, but it didn't appear](https://github.com/hivewallet/hive-mac/wiki/FAQ#a-transaction-was-sent-to-my-wallet-but-it-didnt-appear-on-the-list-in-hive)" to resynchronize the wallet. This will probably cancel the transaction completely and free up your funds so you can send them again.
 
+#### I tried rebuilding the wallet a few times, but Hive always crashes before it finishes the sync.
+
+This sometimes happens if you're regularly receiving a lot of very complex transactions from some services that send them to many recipients at once. Unfortunately there's no quick fix for this. The only thing you can do at this point is import the wallet or the private key into another wallet app and manage the funds from there.
+
 #### Where can I find Hive's log files?
 
 If you have a reasonably new version of Hive, you can go to Tools > Debugging Info and click the "Open log directory" button at the bottom. The files are located in `~/Library/Logs/Hive`.
